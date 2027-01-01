@@ -1,0 +1,873 @@
+---
+title: "Deinonychus December 2026"
+date: 2026-12-31
+slug: /2026/12
+tags: [monthly-report, project-activity]
+---
+
+import GitHubProfileCard from '@site/src/components/GitHubProfileCard';
+
+
+# Summary
+
+| | |
+|--------|-------|
+| **Total Items** | 440 (99 planned, 341 opportunistic) |
+| **Automation** | 34.6% (233 bot PRs out of 673 total PRs) |
+| **Contributors** | 30 total, 23 new |
+
+
+## Desktop
+
+![area/gnome](https://img.shields.io/badge/area%2Fgnome-28A745?style=flat-square) ![area/aurora](https://img.shields.io/badge/area%2Faurora-1D76DB?style=flat-square) ![area/bling](https://img.shields.io/badge/area%2Fbling-F9C74F?style=flat-square)
+
+*GNOME desktop environment, Aurora variant (KDE), and terminal enhancements*
+
+> Status: _ChillOps_
+
+---
+
+## Development
+
+![area/dx](https://img.shields.io/badge/area%2Fdx-17A2B8?style=flat-square)
+
+*Development tools and IDE integrations*
+
+> Status: _ChillOps_
+
+### Homebrew
+
+#### Package Updates
+
+![Production Tap](https://img.shields.io/badge/production--tap-38%20updates-blue?style=flat-square) ![Experimental Tap](https://img.shields.io/badge/experimental--tap-91%20updates-orange?style=flat-square)
+
+**129 automated updates** this month via GitHub Actions. Homebrew tap version bumps ensure Bluefin users always have access to the latest stable releases.
+
+##### Quick Summary
+
+| Tap | Updates |
+|-----|---------|
+| production-tap | 38 |
+| experimental-tap | 91 |
+
+<details>
+<summary>View all production-tap updates (38)</summary>
+
+| Package | Versions | PR |
+|---------|----------|-----|
+| antigravity-linux | 2.43.1 → 2.37.0 (10 updates) | [#933](https://github.com/ublue-os/homebrew-tap/pull/933) |
+| visual-studio-code-linux | 1.151.1 → 1.149.0 (5 updates) | [#926](https://github.com/ublue-os/homebrew-tap/pull/926) |
+| jetbrains-toolbox-linux | 3.10.2.90612 → 3.10.0.90010 (3 updates) | [#934](https://github.com/ublue-os/homebrew-tap/pull/934) |
+| lm-studio-linux | 0.4.32 → 0.4.30 (3 updates) | [#929](https://github.com/ublue-os/homebrew-tap/pull/929) |
+| goose-linux | 1.64.0 → 1.62.0 (3 updates) | [#924](https://github.com/ublue-os/homebrew-tap/pull/924) |
+| pmbootstrap | 3.13.1 → 3.13.0 (2 updates) | [#932](https://github.com/ublue-os/homebrew-tap/pull/932) |
+| 1password-cli-linux | 2.44.0 → 2.43.0 (2 updates) | [#922](https://github.com/ublue-os/homebrew-tap/pull/922) |
+| 1password-gui-linux | 8.12.50 | [#914](https://github.com/ublue-os/homebrew-tap/pull/914) |
+| antigravity-ide-linux | 2.10.0 | [#891](https://github.com/ublue-os/homebrew-tap/pull/891) |
+| linux-mcp-server | 1.9.0 | [#884](https://github.com/ublue-os/homebrew-tap/pull/884) |
+
+</details>
+
+<details>
+<summary>View all experimental-tap updates (91)</summary>
+
+| Package | Versions | PR |
+|---------|----------|-----|
+| emdash-linux | 1.2.35 → 1.2.19 (14 updates) | [#1172](https://github.com/ublue-os/homebrew-experimental-tap/pull/1172) |
+| claude-desktop-linux | 20.12914.0 → 19.9903.0 (12 updates) | [#1173](https://github.com/ublue-os/homebrew-experimental-tap/pull/1173) |
+| cursor-linux | 3.37.9 → 3.34.8 (11 updates) | [#1171](https://github.com/ublue-os/homebrew-experimental-tap/pull/1171) |
+| chatgpt-linux | 26.1218.102019 → 26.1209.21633 (11 updates) | [#1160](https://github.com/ublue-os/homebrew-experimental-tap/pull/1160) |
+| opencode-desktop-linux | 2.7.0 → 2.6.1 (7 updates) | [#1167](https://github.com/ublue-os/homebrew-experimental-tap/pull/1167) |
+| windsurf-linux | 3.18.13 → 3.17.20 (6 updates) | [#1152](https://github.com/ublue-os/homebrew-experimental-tap/pull/1152) |
+| kiro-cli-linux | 3.14.0 → 3.10.3 (6 updates) | [#1141](https://github.com/ublue-os/homebrew-experimental-tap/pull/1141) |
+| rider-linux | 2026.3.2.1 → 2026.3.2 (2 updates) | [#1163](https://github.com/ublue-os/homebrew-experimental-tap/pull/1163) |
+| clion-linux | 2026.3.2.1 → 2026.3.2 (2 updates) | [#1145](https://github.com/ublue-os/homebrew-experimental-tap/pull/1145) |
+| rubymine-linux | 2026.3.2.1 → 2026.3.2 (2 updates) | [#1147](https://github.com/ublue-os/homebrew-experimental-tap/pull/1147) |
+| craft-agents-linux | 0.16.5 → 0.16.4 (2 updates) | [#1128](https://github.com/ublue-os/homebrew-experimental-tap/pull/1128) |
+| distrobox2 | 2.0.0 | [#1149](https://github.com/ublue-os/homebrew-experimental-tap/pull/1149) |
+| proton-mail-bridge-linux | 3.27.3 | [#1137](https://github.com/ublue-os/homebrew-experimental-tap/pull/1137) |
+| proton-pass-linux | 1.46.0 | [#1130](https://github.com/ublue-os/homebrew-experimental-tap/pull/1130) |
+| datagrip-linux | 2026.3.2 | [#1104](https://github.com/ublue-os/homebrew-experimental-tap/pull/1104) |
+| dataspell-linux | 2026.1.3.3 | [#1105](https://github.com/ublue-os/homebrew-experimental-tap/pull/1105) |
+| goland-linux | 2026.3.2 | [#1106](https://github.com/ublue-os/homebrew-experimental-tap/pull/1106) |
+| intellij-idea-linux | 2026.3.2 | [#1107](https://github.com/ublue-os/homebrew-experimental-tap/pull/1107) |
+| jetbrains-gateway-linux | 2026.3.2 | [#1108](https://github.com/ublue-os/homebrew-experimental-tap/pull/1108) |
+| phpstorm-linux | 2026.3.2 | [#1111](https://github.com/ublue-os/homebrew-experimental-tap/pull/1111) |
+| pycharm-linux | 2026.3.2 | [#1112](https://github.com/ublue-os/homebrew-experimental-tap/pull/1112) |
+| rustrover-linux | 2026.3.3 | [#1115](https://github.com/ublue-os/homebrew-experimental-tap/pull/1115) |
+| webstorm-linux | 2026.3.2 | [#1116](https://github.com/ublue-os/homebrew-experimental-tap/pull/1116) |
+| positron-linux | 2026.12.0 | [#1101](https://github.com/ublue-os/homebrew-experimental-tap/pull/1101) |
+| gitkraken-linux | 12.8.0 | [#1092](https://github.com/ublue-os/homebrew-experimental-tap/pull/1092) |
+| lumo-desktop-linux | 0.5.12 | [#1082](https://github.com/ublue-os/homebrew-experimental-tap/pull/1082) |
+| dockerd-linux | 29.10.2 | [#1075](https://github.com/ublue-os/homebrew-experimental-tap/pull/1075) |
+
+</details>
+
+---
+
+## Ecosystem
+
+![area/brew](https://img.shields.io/badge/area%2Fbrew-E8590C?style=flat-square) ![area/bluespeed](https://img.shields.io/badge/area%2Fbluespeed-1D76DB?style=flat-square) ![area/flatpak](https://img.shields.io/badge/area%2Fflatpak-9333EA?style=flat-square)
+
+*Homebrew packages, AI/ML tools (Bluespeed), and Flatpak applications*
+
+> Status: _ChillOps_
+
+---
+
+## System Services & Policies
+
+![area/services](https://img.shields.io/badge/area%2Fservices-4A90E2?style=flat-square) ![area/policy](https://img.shields.io/badge/area%2Fpolicy-5B8BC1?style=flat-square)
+
+*Systemd services and system-level policies*
+
+> Status: _ChillOps_
+
+---
+
+## Hardware
+
+![area/hardware](https://img.shields.io/badge/area%2Fhardware-F59E0B?style=flat-square) ![area/nvidia](https://img.shields.io/badge/area%2Fnvidia-76B900?style=flat-square) ![aarch64](https://img.shields.io/badge/aarch64-F59E0B?style=flat-square)
+
+*Hardware support, drivers, NVIDIA GPU, and ARM64 architecture*
+
+> Status: _ChillOps_
+
+---
+
+## Infrastructure
+
+![area/iso](https://img.shields.io/badge/area%2Fiso-A0522D?style=flat-square) ![area/upstream](https://img.shields.io/badge/area%2Fupstream-5CB85C?style=flat-square) ![area/buildstream](https://img.shields.io/badge/area%2Fbuildstream-0066FF?style=flat-square) ![area/finpilot](https://img.shields.io/badge/area%2Ffinpilot-7C3AED?style=flat-square) ![area/just](https://img.shields.io/badge/area%2Fjust-E99695?style=flat-square) ![area/testing](https://img.shields.io/badge/area%2Ftesting-F59E0B?style=flat-square)
+
+*ISO images, upstream integration, build systems, and testing frameworks*
+
+> Status: _ChillOps_
+
+---
+
+## Documentation
+
+![kind/documentation](https://img.shields.io/badge/kind%2Fdocumentation-0066FF?style=flat-square)
+
+*Documentation improvements and additions*
+
+> Status: _ChillOps_
+
+---
+
+## Tech Debt
+
+![kind/tech-debt](https://img.shields.io/badge/kind%2Ftech-debt-D4A259?style=flat-square) ![kind/parity](https://img.shields.io/badge/kind%2Fparity-9333EA?style=flat-square)
+
+*Maintenance work and feature parity between variants*
+
+> Status: _ChillOps_
+
+---
+
+## Automation
+
+![kind/automation](https://img.shields.io/badge/kind%2Fautomation-5B8BC1?style=flat-square) ![kind/github-action](https://img.shields.io/badge/kind%2Fgithub-action-2088FF?style=flat-square) ![kind/renovate](https://img.shields.io/badge/kind%2Frenovate-3B82F6?style=flat-square)
+
+*CI/CD pipelines, GitHub Actions, and automated dependency updates*
+
+> Status: _ChillOps_
+
+---
+
+## Localization
+
+![kind/translation](https://img.shields.io/badge/kind%2Ftranslation-8B5CF6?style=flat-square)
+
+*Translation and internationalization work*
+
+> Status: _ChillOps_
+
+---
+
+## Other
+
+- chore(deps): update projectbluefin/actions digest to d30de66 by [@​mergeraptor](https://github.com/mergeraptor) in [#1998](https://github.com/projectbluefin/common/pull/1998)
+- chore(deps): update projectbluefin/testsuite digest to ddb4404 by [@​mergeraptor](https://github.com/mergeraptor) in [#1991](https://github.com/projectbluefin/common/pull/1991)
+- fix(bazaar): run bazaar-daemon for the background service by [@​hanthor](https://github.com/hanthor) in [#2001](https://github.com/projectbluefin/common/pull/2001)
+- fix(just): stop claiming VM removal worked when it failed by [@​hanthor](https://github.com/hanthor) in [#2011](https://github.com/projectbluefin/common/pull/2011)
+- ci: alert when weekly release and other unattended jobs fail by [@​hanthor](https://github.com/hanthor) in [#2006](https://github.com/projectbluefin/common/pull/2006)
+- docs: list the automated failure-alert job in the workflow guide by [@​j1mc](https://github.com/j1mc) in [#2008](https://github.com/projectbluefin/common/pull/2008)
+- fix(build): retry the security key rules download when a server hiccups by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1976](https://github.com/projectbluefin/common/pull/1976)
+- fix(ci): check the Bluefin app lists and their app names before they ship by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1974](https://github.com/projectbluefin/common/pull/1974)
+- test(tpm2): check that cancelling disk auto-unlock setup changes nothing by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1983](https://github.com/projectbluefin/common/pull/1983)
+- fix(just): keep notes readable in the bug report comments ujust posts by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1985](https://github.com/projectbluefin/common/pull/1985)
+- fix(framework): drop Framework 13 text-scaling override by [@​j1mc](https://github.com/j1mc) in [#1993](https://github.com/projectbluefin/common/pull/1993)
+- feat(bazaar): add the Irori game launcher to the app store's Games section by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2004](https://github.com/projectbluefin/common/pull/2004)
+- fix(brew): install the Control Center app after an interrupted move by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1999](https://github.com/projectbluefin/common/pull/1999)
+- fix(chairlift): check Control Center settings against the version people have by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1996](https://github.com/projectbluefin/common/pull/1996)
+- chore(deps): update projectbluefin/actions digest to 07da704 by [@​mergeraptor](https://github.com/mergeraptor) in [#1990](https://github.com/projectbluefin/common/pull/1990)
+- chore(deps): update ghcr.io/projectbluefin/bluefin-wallpapers-gnome:latest docker digest to ec191cf by [@​mergeraptor](https://github.com/mergeraptor) in [#1988](https://github.com/projectbluefin/common/pull/1988)
+- chore(deps): update projectbluefin/testsuite digest to 6cc7660 by [@​mergeraptor](https://github.com/mergeraptor) in [#1978](https://github.com/projectbluefin/common/pull/1978)
+- chore(deps): update projectbluefin/actions digest to 92445db by [@​mergeraptor](https://github.com/mergeraptor) in [#1979](https://github.com/projectbluefin/common/pull/1979)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#1969](https://github.com/projectbluefin/common/pull/1969)
+- test(bazaar-preview): check the preview copies the store add-on and restarts cleanly by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1970](https://github.com/projectbluefin/common/pull/1970)
+- chore(deps): update projectbluefin/actions digest to 9a8faac by [@​mergeraptor](https://github.com/mergeraptor) in [#1957](https://github.com/projectbluefin/common/pull/1957)
+- test(brew): fail the tap --trust check when grep itself errors by [@​kylerankin](https://github.com/kylerankin) in [#1962](https://github.com/projectbluefin/common/pull/1962)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#1948](https://github.com/projectbluefin/common/pull/1948)
+- chore(deps): update dependency projectbluefin/chairlift to v26.12.11 by [@​mergeraptor](https://github.com/mergeraptor) in [#1958](https://github.com/projectbluefin/common/pull/1958)
+- fix(dconf): show GNOME Firmware in the Utilities app folder by [@​Karibhou](https://github.com/Karibhou) in [#1964](https://github.com/projectbluefin/common/pull/1964)
+- ci(release): publish weekly YY.MM.N common releases by [@​castrojo](https://github.com/castrojo) in [#1912](https://github.com/projectbluefin/common/pull/1912)
+- fix(flatpak): prune unmaintained full-desktop flatpaks by [@​castrojo](https://github.com/castrojo) in [#1906](https://github.com/projectbluefin/common/pull/1906)
+- fix(just): make ujust bazaar-preview also install hooks and restart Bazaar cleanly by [@​hanthor](https://github.com/hanthor) in [#1933](https://github.com/projectbluefin/common/pull/1933)
+- fix(bling): stop crash on new fish accounts and fix legacy uninstall by [@​hanthor](https://github.com/hanthor) in [#1932](https://github.com/projectbluefin/common/pull/1932)
+- chore(ci): stop installing an unused math library during automated checks by [@​j1mc](https://github.com/j1mc) in [#1937](https://github.com/projectbluefin/common/pull/1937)
+- fix(zsh): make tab completion work reliably in new shells by [@​Xarianne](https://github.com/Xarianne) in [#1938](https://github.com/projectbluefin/common/pull/1938)
+- fix: repair broken links in the built-in assistant guide by [@​j1mc](https://github.com/j1mc) in [#1941](https://github.com/projectbluefin/common/pull/1941)
+- docs: correct two help pages about release checks and app-list validation by [@​SNThrailkill](https://github.com/SNThrailkill) in [#1951](https://github.com/projectbluefin/common/pull/1951)
+- chore(deps): update projectbluefin/actions digest to 68dfa3f by [@​mergeraptor](https://github.com/mergeraptor) in [#1947](https://github.com/projectbluefin/common/pull/1947)
+- chore(deps): update docker.io/library/golang:alpine docker digest to 8a75a68 by [@​mergeraptor](https://github.com/mergeraptor) in [#1953](https://github.com/projectbluefin/common/pull/1953)
+- chore(deps): update ghcr.io/sigstore/cosign/cosign docker tag to v3.1.7 by [@​mergeraptor](https://github.com/mergeraptor) in [#1952](https://github.com/projectbluefin/common/pull/1952)
+- chore(deps): update dependency projectbluefin/chairlift to v26.12.9 by [@​mergeraptor](https://github.com/mergeraptor) in [#1945](https://github.com/projectbluefin/common/pull/1945)
+- chore(tests): run the libvirt helper tests in just test by [@​hanthor](https://github.com/hanthor) in [#1936](https://github.com/projectbluefin/common/pull/1936)
+- ci: check hardware-maker Brewfiles in the Brewfile validation by [@​hanthor](https://github.com/hanthor) in [#1935](https://github.com/projectbluefin/common/pull/1935)
+- fix: show calendar year in fastfetch install date by [@​hanthor](https://github.com/hanthor) in [#1934](https://github.com/projectbluefin/common/pull/1934)
+- chore: remove unused pre-commit check and build tool by [@​hanthor](https://github.com/hanthor) in [#1943](https://github.com/projectbluefin/common/pull/1943)
+- chore(ci): remove the switched-off check for the retired Bluefin edition by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1942](https://github.com/projectbluefin/common/pull/1942)
+- fix(just): hide hostname, IPv6 and MAC addresses in ujust verify logs by [@​hanthor](https://github.com/hanthor) in [#1931](https://github.com/projectbluefin/common/pull/1931)
+- docs: correct system file examples by [@​marczuverink](https://github.com/marczuverink) in [#1940](https://github.com/projectbluefin/common/pull/1940)
+- chore(deps): update docker.io/library/alpine:latest docker digest to deacde4 by [@​mergeraptor](https://github.com/mergeraptor) in [#1913](https://github.com/projectbluefin/common/pull/1913)
+- chore(deps): update projectbluefin/testsuite digest to 1ccf5dd by [@​mergeraptor](https://github.com/mergeraptor) in [#1914](https://github.com/projectbluefin/common/pull/1914)
+- chore(deps): update docker.io/library/golang:alpine docker digest to 5f45016 by [@​mergeraptor](https://github.com/mergeraptor) in [#1915](https://github.com/projectbluefin/common/pull/1915)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#1898](https://github.com/projectbluefin/common/pull/1898)
+- chore(deps): update projectbluefin/actions digest to 6ba194f by [@​mergeraptor](https://github.com/mergeraptor) in [#1911](https://github.com/projectbluefin/common/pull/1911)
+- fix(uupd): only let people at the computer or admins update without a password by [@​dtg01100](https://github.com/dtg01100) in [#1869](https://github.com/projectbluefin/common/pull/1869)
+- feat(ujust): share built-in terminal commands across Dakota and Utah by [@​Xarianne](https://github.com/Xarianne) in [#1855](https://github.com/projectbluefin/common/pull/1855)
+- feat(bluefin): keep older apps dark in dark mode on every edition by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1881](https://github.com/projectbluefin/common/pull/1881)
+- fix(wallpaper): keep one connection open when asking for location, so southern-hemisphere wallpapers work by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1866](https://github.com/projectbluefin/common/pull/1866)
+- fix(ci): check image tags with one registry request each by [@​Danathar](https://github.com/Danathar) in [#1683](https://github.com/projectbluefin/common/pull/1683)
+- fix(bazaar): install MEGAsync from FlatPark instead of Flathub's EOL build by [@​Karibhou](https://github.com/Karibhou) in [#1897](https://github.com/projectbluefin/common/pull/1897)
+- chore(deps): update projectbluefin/actions digest to 23cbbfe by [@​mergeraptor](https://github.com/mergeraptor) in [#1901](https://github.com/projectbluefin/common/pull/1901)
+- ci(build): wait for GitHub's request allowance to refill before retrying image signing by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1899](https://github.com/projectbluefin/common/pull/1899)
+- chore(deps): update projectbluefin/actions digest to 972af67 by [@​mergeraptor](https://github.com/mergeraptor) in [#1894](https://github.com/projectbluefin/common/pull/1894)
+- feat(uupd): own the update services, config and polkit rule in Common by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1857](https://github.com/projectbluefin/common/pull/1857)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#1854](https://github.com/projectbluefin/common/pull/1854)
+- ci(build): stop a GitHub rate limit from failing the required image check by [@​dtg01100](https://github.com/dtg01100) in [#1880](https://github.com/projectbluefin/common/pull/1880)
+- ci(build): retry image signing when the signing service hiccups by [@​dtg01100](https://github.com/dtg01100) in [#1889](https://github.com/projectbluefin/common/pull/1889)
+- fix(dconf): forward the bundled docs PDF to Papers from the logo menu by [@​repires](https://github.com/repires) in [#1851](https://github.com/projectbluefin/common/pull/1851)
+- chore(deps): update dependency projectbluefin/chairlift to v26.12.7 by [@​mergeraptor](https://github.com/mergeraptor) in [#1892](https://github.com/projectbluefin/common/pull/1892)
+- chore(deps): update ghcr.io/projectbluefin/bluefin-wallpapers-gnome:latest docker digest to e8cf0f1 by [@​mergeraptor](https://github.com/mergeraptor) in [#1886](https://github.com/projectbluefin/common/pull/1886)
+- chore(deps): update docker.io/library/golang:alpine docker digest to 116c17d by [@​mergeraptor](https://github.com/mergeraptor) in [#1890](https://github.com/projectbluefin/common/pull/1890)
+- fix(bazaar): restore Epic Games Launcher downloads in Bluefin's app store by [@​j1mc](https://github.com/j1mc) in [#1893](https://github.com/projectbluefin/common/pull/1893)
+- docs(supply-chain): show the working command for checking what software is inside our images by [@​j1mc](https://github.com/j1mc) in [#1884](https://github.com/projectbluefin/common/pull/1884)
+- docs: remove Bluefin LTS and Bluefin Classic references by [@​castrojo](https://github.com/castrojo) in [#1876](https://github.com/projectbluefin/common/pull/1876)
+- chore(deps): update projectbluefin/actions digest to 996f0e1 by [@​mergeraptor](https://github.com/mergeraptor) in [#1875](https://github.com/projectbluefin/common/pull/1875)
+- docs(supply-chain): show the working command for checking our images are genuine by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1872](https://github.com/projectbluefin/common/pull/1872)
+- fix(framework): stop the AMD Framework 13 headphone workaround from muting Bluefin Dakota by [@​Karibhou](https://github.com/Karibhou) in [#1874](https://github.com/projectbluefin/common/pull/1874)
+- fix(tpm2): let automatic disk unlock find the encrypted drive on Dakota installs by [@​Karibhou](https://github.com/Karibhou) in [#1865](https://github.com/projectbluefin/common/pull/1865)
+- chore(deps): update dependency projectbluefin/chairlift to v26.12.6 by [@​mergeraptor](https://github.com/mergeraptor) in [#1850](https://github.com/projectbluefin/common/pull/1850)
+- chore(deps): update ghcr.io/projectbluefin/bluefin-wallpapers-gnome:latest docker digest to 098e364 by [@​mergeraptor](https://github.com/mergeraptor) in [#1839](https://github.com/projectbluefin/common/pull/1839)
+- chore(deps): update projectbluefin/actions digest to 4afe8ce by [@​mergeraptor](https://github.com/mergeraptor) in [#1853](https://github.com/projectbluefin/common/pull/1853)
+- feat(ghostty): make the terminal follow the desktop light and dark mode by default by [@​j1mc](https://github.com/j1mc) in [#1856](https://github.com/projectbluefin/common/pull/1856)
+- ci(alert): stop strangers' issues from hiding the build-failure warning by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1859](https://github.com/projectbluefin/common/pull/1859)
+- refactor(system_files): remove classic-only launchers and rechunker-group-fix by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1858](https://github.com/projectbluefin/common/pull/1858)
+- fix(bazaar): point Steam dialog at Game Mode and open Control Center by [@​castrojo](https://github.com/castrojo) in [#1861](https://github.com/projectbluefin/common/pull/1861)
+- fix: forward the bundled docs PDF to Papers via the document portal by [@​kylerankin](https://github.com/kylerankin) in [#1849](https://github.com/projectbluefin/common/pull/1849)
+- chore(deps): update docker.io/library/golang:alpine docker digest to cf2fc05 by [@​mergeraptor](https://github.com/mergeraptor) in [#1846](https://github.com/projectbluefin/common/pull/1846)
+- fix(desktop): make the Documentation launcher pass the desktop file check by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1844](https://github.com/projectbluefin/common/pull/1844)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#1833](https://github.com/projectbluefin/common/pull/1833)
+- feat(just): add a documented distro override entrypoint by [@​marczuverink](https://github.com/marczuverink) in [#1825](https://github.com/projectbluefin/common/pull/1825)
+- chore(deps): update projectbluefin/actions digest to 14ec598 by [@​mergeraptor](https://github.com/mergeraptor) in [#1838](https://github.com/projectbluefin/common/pull/1838)
+- chore(deps): update dependency projectbluefin/chairlift to v26.12.4 by [@​mergeraptor](https://github.com/mergeraptor) in [#1834](https://github.com/projectbluefin/common/pull/1834)
+- fix(flatpak): update system remote metadata on host before appstream refresh by [@​castrojo](https://github.com/castrojo) in [#1845](https://github.com/projectbluefin/common/pull/1845)
+- chore(bluefin): remove Ptyxis configuration by [@​castrojo](https://github.com/castrojo) in [#1831](https://github.com/projectbluefin/common/pull/1831)
+- chore(dash-to-dock): drop startup overview override by [@​castrojo](https://github.com/castrojo) in [#1830](https://github.com/projectbluefin/common/pull/1830)
+- fix(flatpak): install first-boot Flatpaks without delaying boot targets by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#1812](https://github.com/projectbluefin/common/pull/1812)
+- revert(bluefin): remove ChairLift first-login setup service by [@​castrojo](https://github.com/castrojo) in [#1832](https://github.com/projectbluefin/common/pull/1832)
+- feat(branding): ship Bluefin logo artwork from Common by [@​marczuverink](https://github.com/marczuverink) in [#1826](https://github.com/projectbluefin/common/pull/1826)
+- feat(fastfetch): read the install date and hide empty weekly stats by [@​kylerankin](https://github.com/kylerankin) in [#1827](https://github.com/projectbluefin/common/pull/1827)
+- chore(deps): update projectbluefin/testsuite digest to abf5e5f by [@​mergeraptor](https://github.com/mergeraptor) in [#1811](https://github.com/projectbluefin/common/pull/1811)
+- chore(just): remove obsolete ujust commands superseded by chairlift by [@​castrojo](https://github.com/castrojo) in [#1753](https://github.com/projectbluefin/common/pull/1753)
+- docs: correct the source of default apps by [@​Karibhou](https://github.com/Karibhou) in [#1808](https://github.com/projectbluefin/common/pull/1808)
+- chore(deps): update projectbluefin/testsuite digest to e29769a by [@​mergeraptor](https://github.com/mergeraptor) in [#1805](https://github.com/projectbluefin/common/pull/1805)
+- feat: record which Bluefin version started at boot for all editions by [@​j1mc](https://github.com/j1mc) in [#1796](https://github.com/projectbluefin/common/pull/1796)
+- chore(motd): update Bazaar link from GitHub to GitLab by [@​kreed](https://github.com/kreed) in [#5299](https://github.com/ublue-os/bluefin/pull/5299)
+- fix(brew): sync artwork.Brewfile with common (projectbluefin/tap, drop removed casks) by [@​repires](https://github.com/repires) in [#5318](https://github.com/ublue-os/bluefin/pull/5318)
+- fix: inherit toolbox (Toolbx) from the upstream base image by [@​murphym18](https://github.com/murphym18) in [#5340](https://github.com/ublue-os/bluefin/pull/5340)
+- fix: block the tls kernel module as a Dirty Wrap stopgap by [@​juanresendiz813](https://github.com/juanresendiz813) in [#5338](https://github.com/ublue-os/bluefin/pull/5338)
+- fix: set os-release identity on Fedora Remix bases by [@​bsherman](https://github.com/bsherman) in [#5327](https://github.com/ublue-os/bluefin/pull/5327)
+- fix: restore Fedora Toolbx in Bluefin images by [@​murphym18](https://github.com/murphym18) in [#5330](https://github.com/ublue-os/bluefin/pull/5330)
+- fix(renovate): stop the ChairLift stability status from aborting runs by [@​repires](https://github.com/repires) in [#5308](https://github.com/ublue-os/bluefin/pull/5308)
+- fix(bazaar): ship the hooks.py that bazaar.yaml calls by [@​repires](https://github.com/repires) in [#5302](https://github.com/ublue-os/bluefin/pull/5302)
+- fix(dx): give root a subuid/subgid range so incus containers start by [@​repires](https://github.com/repires) in [#5304](https://github.com/ublue-os/bluefin/pull/5304)
+- fix(dx): add every wheel user to docker, incus-admin and libvirt by [@​repires](https://github.com/repires) in [#5306](https://github.com/ublue-os/bluefin/pull/5306)
+- fix: install and pin Thunderbird ESR so existing users don't get a second copy by [@​juanresendiz813](https://github.com/juanresendiz813) in [#5292](https://github.com/ublue-os/bluefin/pull/5292)
+- fix(brew): install bbrew from homebrew/core by [@​juanresendiz813](https://github.com/juanresendiz813) in [#5291](https://github.com/ublue-os/bluefin/pull/5291)
+- fix: switch to the regular Thunderbird Flatpak and fix stale dock pins by [@​pedrohqb](https://github.com/pedrohqb) in [#5290](https://github.com/ublue-os/bluefin/pull/5290)
+- chore: Remove F44 by [@​inffy](https://github.com/inffy) in [#5279](https://github.com/ublue-os/bluefin/pull/5279)
+- fix(just): detect DX images by image-name in install-system-flatpaks by [@​tylerlange](https://github.com/tylerlange) in [#5263](https://github.com/ublue-os/bluefin/pull/5263)
+- fix(luks): bind TPM2 auto-unlock to PCR 7 by [@​juanresendiz813](https://github.com/juanresendiz813) in [#5267](https://github.com/ublue-os/bluefin/pull/5267)
+- fix(flatpak): make FlatPark apps show up in Bazaar by [@​juanresendiz813](https://github.com/juanresendiz813) in [#5260](https://github.com/ublue-os/bluefin/pull/5260)
+- fix(ci): keep legacy cosign signatures on cosign-installer v4 by [@​juanresendiz813](https://github.com/juanresendiz813) in [#5261](https://github.com/ublue-os/bluefin/pull/5261)
+- fix: block the tls kernel module as a Dirty Wrap stopgap by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2365](https://github.com/ublue-os/bluefin-lts/pull/2365)
+- fix(build): ship an empty /etc/machine-id by [@​repires](https://github.com/repires) in [#2342](https://github.com/ublue-os/bluefin-lts/pull/2342)
+- fix(zfs): load the zfs module at boot only when a pool is configured by [@​repires](https://github.com/repires) in [#2329](https://github.com/ublue-os/bluefin-lts/pull/2329)
+- fix(dx): install what podman machine needs by [@​repires](https://github.com/repires) in [#2330](https://github.com/ublue-os/bluefin-lts/pull/2330)
+- fix(rebase-helper): warn before rebasing to lts-hwe or gdx without the ublue key by [@​repires](https://github.com/repires) in [#2332](https://github.com/ublue-os/bluefin-lts/pull/2332)
+- fix(hwe): match kernel-tools and kernel-headers to the HWE kernel by [@​repires](https://github.com/repires) in [#2336](https://github.com/ublue-os/bluefin-lts/pull/2336)
+- docs: say no LTS installer ISO is published right now by [@​repires](https://github.com/repires) in [#2338](https://github.com/ublue-os/bluefin-lts/pull/2338)
+- fix(bazaar): update curated.yaml to Bazaar's new schema by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2323](https://github.com/ublue-os/bluefin-lts/pull/2323)
+- fix(dconf): use the Utilities directory file gnome-shell ships by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2324](https://github.com/ublue-os/bluefin-lts/pull/2324)
+- fix(desktop): install and pin Thunderbird ESR by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2327](https://github.com/ublue-os/bluefin-lts/pull/2327)
+- fix(brew): install bbrew from homebrew/core by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2322](https://github.com/ublue-os/bluefin-lts/pull/2322)
+- fix(bling): use paging=never for bat aliases by [@​codexico](https://github.com/codexico) in [#2320](https://github.com/ublue-os/bluefin-lts/pull/2320)
+- fix(zfs): install ZFS userspace from the OpenZFS EL10 repo by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2317](https://github.com/ublue-os/bluefin-lts/pull/2317)
+- fix(luks): bind TPM2 auto-unlock to PCR 7 by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2302](https://github.com/ublue-os/bluefin-lts/pull/2302)
+- fix(selinux): let polkit and colord look up the GDM greeter user by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2295](https://github.com/ublue-os/bluefin-lts/pull/2295)
+- fix(flatpak): make FlatPark apps show up in Bazaar by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2294](https://github.com/ublue-os/bluefin-lts/pull/2294)
+- fix(compass): stop shipping Compass from the experimental tap by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2289](https://github.com/ublue-os/bluefin-lts/pull/2289)
+- fix(containers): verify Red Hat registry images with the sigstore key by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2288](https://github.com/ublue-os/bluefin-lts/pull/2288)
+- fix(ci): keep legacy cosign signatures on cosign-installer v4 by [@​juanresendiz813](https://github.com/juanresendiz813) in [#2290](https://github.com/ublue-os/bluefin-lts/pull/2290)
+- make the bump run more often by [@​inffy](https://github.com/inffy) in [#935](https://github.com/ublue-os/homebrew-tap/pull/935)
+- fix(antigravity-linux): update StartupWMClass to antigravity-app by [@​King-of-Infinite-Space](https://github.com/King-of-Infinite-Space) in [#930](https://github.com/ublue-os/homebrew-tap/pull/930)
+- fix: fix antigravity binary to new name by [@​inffy](https://github.com/inffy) in [#928](https://github.com/ublue-os/homebrew-tap/pull/928)
+- metrics followup by [@​inffy](https://github.com/inffy) in [#920](https://github.com/ublue-os/homebrew-tap/pull/920)
+- Publish tap metrics by [@​flaviomartil](https://github.com/flaviomartil) in [#908](https://github.com/ublue-os/homebrew-tap/pull/908)
+- fix(asusctl-linux): restore service state after upgrade or reinstall by [@​repires](https://github.com/repires) in [#903](https://github.com/ublue-os/homebrew-tap/pull/903)
+- feat(bazzite-wallpapers): support macOS by [@​repires](https://github.com/repires) in [#906](https://github.com/ublue-os/homebrew-tap/pull/906)
+- fix: make the tap Brewfiles installable with brew bundle by [@​repires](https://github.com/repires) in [#905](https://github.com/ublue-os/homebrew-tap/pull/905)
+- fix(goose-linux): call rpm2cpio and cpio from the Homebrew prefix by [@​repires](https://github.com/repires) in [#899](https://github.com/ublue-os/homebrew-tap/pull/899)
+- fix shellcheck warnings by [@​inffy](https://github.com/inffy) in [#902](https://github.com/ublue-os/homebrew-tap/pull/902)
+- update automerge workflow by [@​inffy](https://github.com/inffy) in [#886](https://github.com/ublue-os/homebrew-tap/pull/886)
+- fix automerge setup by [@​inffy](https://github.com/inffy) in [#885](https://github.com/ublue-os/homebrew-tap/pull/885)
+- add automerge setup by [@​inffy](https://github.com/inffy) in [#882](https://github.com/ublue-os/homebrew-tap/pull/882)
+- fix(proton-mail-bridge-linux): install desktop entry for window icon by [@​inffy](https://github.com/inffy) in [#1156](https://github.com/ublue-os/homebrew-experimental-tap/pull/1156)
+- fix(proton-mail-bridge-linux): fix binary, desktop entry and icon paths by [@​inffy](https://github.com/inffy) in [#1155](https://github.com/ublue-os/homebrew-experimental-tap/pull/1155)
+- fix(emacs-app-linux): fix native-comp, desktop entries, schemas, and wrapper paths by [@​jedace07](https://github.com/jedace07) in [#1144](https://github.com/ublue-os/homebrew-experimental-tap/pull/1144)
+- Add Blender and Blender LTS casks for Linux by [@​jedace07](https://github.com/jedace07) in [#1119](https://github.com/ublue-os/homebrew-experimental-tap/pull/1119)
+- Fix opencode-desktop-linux icon artifacts for 2.6.x RPMs by [@​aboe76](https://github.com/aboe76) in [#1126](https://github.com/ublue-os/homebrew-experimental-tap/pull/1126)
+- fix casks autoupdates by [@​inffy](https://github.com/inffy) in [#1125](https://github.com/ublue-os/homebrew-experimental-tap/pull/1125)
+- fix positron by [@​inffy](https://github.com/inffy) in [#1098](https://github.com/ublue-os/homebrew-experimental-tap/pull/1098)
+- fix chatgpt cask by [@​inffy](https://github.com/inffy) in [#1078](https://github.com/ublue-os/homebrew-experimental-tap/pull/1078)
+- fix(sbom): sign in to the image store instead of waiting and giving up by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2157](https://github.com/projectbluefin/documentation/pull/2157)
+- chore(deps): update all non-major dependencies to v8.78.0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2156](https://github.com/projectbluefin/documentation/pull/2156)
+- chore(deps): update dependency serialize-javascript to ^7.1.7 by [@​mergeraptor](https://github.com/mergeraptor) in [#2155](https://github.com/projectbluefin/documentation/pull/2155)
+- test(factory): check that incomplete release numbers are never shown as complete by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2147](https://github.com/projectbluefin/documentation/pull/2147)
+- docs: fix the open pull requests link in contributor guides by [@​hanthor](https://github.com/hanthor) in [#2146](https://github.com/projectbluefin/documentation/pull/2146)
+- docs: fix links that lead to missing pages by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2138](https://github.com/projectbluefin/documentation/pull/2138)
+- docs(index): update desktop description for Dakota by [@​castrojo](https://github.com/castrojo) in [#2137](https://github.com/projectbluefin/documentation/pull/2137)
+- docs(administration): simplify ujust command list to basics by [@​castrojo](https://github.com/castrojo) in [#2136](https://github.com/projectbluefin/documentation/pull/2136)
+- docs: stop translated pages saying Warehouse and Flatseal come with Bluefin by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2135](https://github.com/projectbluefin/documentation/pull/2135)
+- docs(installation): update Secure Boot instructions for Dakota by [@​castrojo](https://github.com/castrojo) in [#2134](https://github.com/projectbluefin/documentation/pull/2134)
+- docs: stop listing Warehouse and Flatseal as built-in apps by [@​hanthor](https://github.com/hanthor) in [#2132](https://github.com/projectbluefin/documentation/pull/2132)
+- Update command-line.md to remove application references by [@​castrojo](https://github.com/castrojo) in [#2129](https://github.com/projectbluefin/documentation/pull/2129)
+- Update bluefin-dx.md by [@​castrojo](https://github.com/castrojo) in [#2128](https://github.com/projectbluefin/documentation/pull/2128)
+- fix: refresh website card images when drawing software changes by [@​Danathar](https://github.com/Danathar) in [#2021](https://github.com/projectbluefin/documentation/pull/2021)
+- chore(deps): update projectbluefin/actions digest to d30de66 by [@​mergeraptor](https://github.com/mergeraptor) in [#2127](https://github.com/projectbluefin/documentation/pull/2127)
+- chore(deps): update all non-major dependencies to v6.0.1 by [@​mergeraptor](https://github.com/mergeraptor) in [#2126](https://github.com/projectbluefin/documentation/pull/2126)
+- fix(reports): count image publishing from the whole month in the monthly report by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2123](https://github.com/projectbluefin/documentation/pull/2123)
+- docs: describe how bug reports and issue commands work today by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2120](https://github.com/projectbluefin/documentation/pull/2120)
+- chore(deps): update projectbluefin/actions digest to 83a75c6 by [@​mergeraptor](https://github.com/mergeraptor) in [#2122](https://github.com/projectbluefin/documentation/pull/2122)
+- docs: update announcement bar for 2026 year in review by [@​castrojo](https://github.com/castrojo) in [#2121](https://github.com/projectbluefin/documentation/pull/2121)
+- fix(reports): keep Year in Review figures when refresh data is missing by [@​j1mc](https://github.com/j1mc) in [#2119](https://github.com/projectbluefin/documentation/pull/2119)
+- chore(deps): update projectbluefin/actions digest to e59e7c9 by [@​mergeraptor](https://github.com/mergeraptor) in [#2117](https://github.com/projectbluefin/documentation/pull/2117)
+- chore(deps): update fontsource monorepo to v6 by [@​mergeraptor](https://github.com/mergeraptor) in [#2115](https://github.com/projectbluefin/documentation/pull/2115)
+- fix(cards): keep preview pictures building with the next font update by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2116](https://github.com/projectbluefin/documentation/pull/2116)
+- chore(deps): update projectbluefin/actions digest to 6051b9a by [@​mergeraptor](https://github.com/mergeraptor) in [#2114](https://github.com/projectbluefin/documentation/pull/2114)
+- fix(changelogs): keep heading levels in order and ignore unknown sources by [@​Worker030](https://github.com/Worker030) in [#2106](https://github.com/projectbluefin/documentation/pull/2106)
+- fix(factory): say when the list of apps was last updated by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2110](https://github.com/projectbluefin/documentation/pull/2110)
+- chore(deps): lock file maintenance by [@​mergeraptor](https://github.com/mergeraptor) in [#2113](https://github.com/projectbluefin/documentation/pull/2113)
+- chore(deps): lock file maintenance by [@​mergeraptor](https://github.com/mergeraptor) in [#2112](https://github.com/projectbluefin/documentation/pull/2112)
+- chore(deps): update projectbluefin/actions digest to 07da704 by [@​mergeraptor](https://github.com/mergeraptor) in [#2111](https://github.com/projectbluefin/documentation/pull/2111)
+- chore(deps): update projectbluefin/actions digest to 5a7cb57 by [@​mergeraptor](https://github.com/mergeraptor) in [#2108](https://github.com/projectbluefin/documentation/pull/2108)
+- fix(reports): leave accounts run as bots out of the weekly list of people by [@​Karibhou](https://github.com/Karibhou) in [#2103](https://github.com/projectbluefin/documentation/pull/2103)
+- fix(reports): keep contributors in the 2026 Year in Review after they contribute again in January by [@​Karibhou](https://github.com/Karibhou) in [#2098](https://github.com/projectbluefin/documentation/pull/2098)
+- ci: open alerts when scheduled jobs or worker deployments fail by [@​j1mc](https://github.com/j1mc) in [#2100](https://github.com/projectbluefin/documentation/pull/2100)
+- docs(reports): This Week in Bluefin: Week 1 by [@​mergeraptor](https://github.com/mergeraptor) in [#2101](https://github.com/projectbluefin/documentation/pull/2101)
+- chore(analytics): refresh public contributor participation by [@​mergeraptor](https://github.com/mergeraptor) in [#2096](https://github.com/projectbluefin/documentation/pull/2096)
+- feat(reports): add Bluefin 2026 Year in Review and annual report pipeline by [@​castrojo](https://github.com/castrojo) in [#2095](https://github.com/projectbluefin/documentation/pull/2095)
+- feat(changelogs): declutter release cards and improve accessibility by [@​castrojo](https://github.com/castrojo) in [#2094](https://github.com/projectbluefin/documentation/pull/2094)
+- chore(deps): update projectbluefin/actions digest to 92445db by [@​mergeraptor](https://github.com/mergeraptor) in [#2093](https://github.com/projectbluefin/documentation/pull/2093)
+- fix(driver-versions): show the kernel Bluefin Server starts with by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2092](https://github.com/projectbluefin/documentation/pull/2092)
+- feat(driver-versions): track Bluefin Server sysexts and 7-week stable history by [@​castrojo](https://github.com/castrojo) in [#2088](https://github.com/projectbluefin/documentation/pull/2088)
+- fix: truncate pre-cutover Bluefin Server releases from site by [@​castrojo](https://github.com/castrojo) in [#2087](https://github.com/projectbluefin/documentation/pull/2087)
+- refactor(server-docs): stop committing server doc copies and sync at build time by [@​castrojo](https://github.com/castrojo) in [#2086](https://github.com/projectbluefin/documentation/pull/2086)
+- docs(server): add Switching Kernels subpage by [@​castrojo](https://github.com/castrojo) in [#2085](https://github.com/projectbluefin/documentation/pull/2085)
+- chore(deps): update all non-major dependencies by [@​mergeraptor](https://github.com/mergeraptor) in [#2084](https://github.com/projectbluefin/documentation/pull/2084)
+- fix: warn when a copied guide's original page has moved or been deleted by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2083](https://github.com/projectbluefin/documentation/pull/2083)
+- chore(deps): update projectbluefin/actions digest to 3987b5d by [@​mergeraptor](https://github.com/mergeraptor) in [#2081](https://github.com/projectbluefin/documentation/pull/2081)
+- fix: keep Tips page add-on cards up to date and safe from outages by [@​Karibhou](https://github.com/Karibhou) in [#2080](https://github.com/projectbluefin/documentation/pull/2080)
+- test(server-docs): check that copied server manual links are safe and stay on this site by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2079](https://github.com/projectbluefin/documentation/pull/2079)
+- chore(deps): update dependency wrangler to v4.176.2 by [@​mergeraptor](https://github.com/mergeraptor) in [#2077](https://github.com/projectbluefin/documentation/pull/2077)
+- docs(server): sync reorganized server docs and nested sysext navigation by [@​castrojo](https://github.com/castrojo) in [#2076](https://github.com/projectbluefin/documentation/pull/2076)
+- chore(deps): update all non-major dependencies to v8.77.0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2075](https://github.com/projectbluefin/documentation/pull/2075)
+- fix: track only stable Bluefin Server releases across docs by [@​castrojo](https://github.com/castrojo) in [#2074](https://github.com/projectbluefin/documentation/pull/2074)
+- chore(deps): update dependency wrangler to v4.176.1 by [@​mergeraptor](https://github.com/mergeraptor) in [#2073](https://github.com/projectbluefin/documentation/pull/2073)
+- chore(deps): update all non-major dependencies by [@​mergeraptor](https://github.com/mergeraptor) in [#2071](https://github.com/projectbluefin/documentation/pull/2071)
+- chore(deps): update publishing workflow action pins by [@​mergeraptor](https://github.com/mergeraptor) in [#2072](https://github.com/projectbluefin/documentation/pull/2072)
+- chore(deps): update dependency satori to v0.67.1 by [@​mergeraptor](https://github.com/mergeraptor) in [#2068](https://github.com/projectbluefin/documentation/pull/2068)
+- chore(deps): update projectbluefin/actions digest to 9a8faac by [@​mergeraptor](https://github.com/mergeraptor) in [#2066](https://github.com/projectbluefin/documentation/pull/2066)
+- chore(deps): lock file maintenance by [@​mergeraptor](https://github.com/mergeraptor) in [#2067](https://github.com/projectbluefin/documentation/pull/2067)
+- chore(deps): update dependency wrangler to v4.176.0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2064](https://github.com/projectbluefin/documentation/pull/2064)
+- chore(deps): lock file maintenance by [@​mergeraptor](https://github.com/mergeraptor) in [#2065](https://github.com/projectbluefin/documentation/pull/2065)
+- chore(deps): update dependency satori to v0.67.0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2063](https://github.com/projectbluefin/documentation/pull/2063)
+- fix(ci): stop the website build on pull requests from holding cache-delete permission by [@​hivecommons-hive](https://github.com/hivecommons-hive) in [#2046](https://github.com/projectbluefin/documentation/pull/2046)
+- chore(deps): update all non-major dependencies by [@​mergeraptor](https://github.com/mergeraptor) in [#2061](https://github.com/projectbluefin/documentation/pull/2061)
+- chore(deps): update oras-project/setup-oras action to v2.0.5 by [@​mergeraptor](https://github.com/mergeraptor) in [#2062](https://github.com/projectbluefin/documentation/pull/2062)
+- docs(reports): This Week in Bluefin: Week 52 by [@​mergeraptor](https://github.com/mergeraptor) in [#2060](https://github.com/projectbluefin/documentation/pull/2060)
+- chore(deps): update dependency caniuse-lite to v1.0.30001835 by [@​mergeraptor](https://github.com/mergeraptor) in [#2059](https://github.com/projectbluefin/documentation/pull/2059)
+- chore(deps): update actions/upload-pages-artifact digest to 184611a by [@​mergeraptor](https://github.com/mergeraptor) in [#2058](https://github.com/projectbluefin/documentation/pull/2058)
+- chore(analytics): refresh public contributor participation by [@​mergeraptor](https://github.com/mergeraptor) in [#2057](https://github.com/projectbluefin/documentation/pull/2057)
+- test(iso-downloads): check that download history survives when Cloudflare's numbers are unavailable by [@​Karibhou](https://github.com/Karibhou) in [#2056](https://github.com/projectbluefin/documentation/pull/2056)
+- chore(deps): update all non-major dependencies by [@​mergeraptor](https://github.com/mergeraptor) in [#2055](https://github.com/projectbluefin/documentation/pull/2055)
+- chore(deps): update all non-major dependencies by [@​mergeraptor](https://github.com/mergeraptor) in [#2053](https://github.com/projectbluefin/documentation/pull/2053)
+- fix(iso-downloads): serve ISOs directly from R2 and count via analytics by [@​castrojo](https://github.com/castrojo) in [#2052](https://github.com/projectbluefin/documentation/pull/2052)
+- chore(deps): update dependency satori to v0.66.1 by [@​mergeraptor](https://github.com/mergeraptor) in [#2051](https://github.com/projectbluefin/documentation/pull/2051)
+- chore(deps): update dependency satori to v0.66.0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2050](https://github.com/projectbluefin/documentation/pull/2050)
+- test(pdf): fail on CI without a browser, and cover a failed browser launch by [@​Karibhou](https://github.com/Karibhou) in [#2049](https://github.com/projectbluefin/documentation/pull/2049)
+- chore(deps): update all non-major dependencies by [@​mergeraptor](https://github.com/mergeraptor) in [#2047](https://github.com/projectbluefin/documentation/pull/2047)
+- fix: repair three Chinese-page links broken by a full-width bracket by [@​SNThrailkill](https://github.com/SNThrailkill) in [#2042](https://github.com/projectbluefin/documentation/pull/2042)
+- fix(changelogs): hide archived and inactive repos from source dropdown by [@​castrojo](https://github.com/castrojo) in [#2044](https://github.com/projectbluefin/documentation/pull/2044)
+- chore(deps): update projectbluefin/actions digest to a106d7b by [@​mergeraptor](https://github.com/mergeraptor) in [#2043](https://github.com/projectbluefin/documentation/pull/2043)
+- feat(iso): rename stable ISOs to bluefin-classic by [@​castrojo](https://github.com/castrojo) in [#87](https://github.com/projectbluefin/iso/pull/87)
+- chore(deps): pin quay.io/centos/centos docker tag to abf577f by [@​mergeraptor](https://github.com/mergeraptor) in [#85](https://github.com/projectbluefin/iso/pull/85)
+- feat(lts-gnome-setup): live session setup with the boot medium read-only by [@​juanresendiz813](https://github.com/juanresendiz813) in [#83](https://github.com/projectbluefin/iso/pull/83)
+- fix(stable): make /mnt a real directory in the live environment by [@​juanresendiz813](https://github.com/juanresendiz813) in [#86](https://github.com/projectbluefin/iso/pull/86)
+- feat(lts-gnome-setup): install definitions, post-install, Flatpaks and language by [@​juanresendiz813](https://github.com/juanresendiz813) in [#82](https://github.com/projectbluefin/iso/pull/82)
+- chore(deps): update taiki-e/install-action digest to 2e53f20 by [@​mergeraptor](https://github.com/mergeraptor) in [#2282](https://github.com/projectbluefin/dakota/pull/2282)
+- chore(deps): update 7 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2277](https://github.com/projectbluefin/dakota/pull/2277)
+- feat(sysext): add vendor compute sysexts (amd-rocm, intel-oneapi, 3-tier nvidia) by [@​castrojo](https://github.com/castrojo) in [#2278](https://github.com/projectbluefin/dakota/pull/2278)
+- chore(deps): track bluefin-bling release archives in track-bst-sources by [@​castrojo](https://github.com/castrojo) in [#2279](https://github.com/projectbluefin/dakota/pull/2279)
+- fix(fstrim): ship and enable weekly TRIM timer (#1536) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2261](https://github.com/projectbluefin/dakota/pull/2261)
+- chore(deps): update taiki-e/install-action digest to fe39cc1 by [@​mergeraptor](https://github.com/mergeraptor) in [#2274](https://github.com/projectbluefin/dakota/pull/2274)
+- fix(sysext): make updates and migration recover from failures by [@​ahmedadan](https://github.com/ahmedadan) in [#2275](https://github.com/projectbluefin/dakota/pull/2275)
+- fix(ownership): fail closed on damaged OCI metadata and tar inputs (#2236) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2243](https://github.com/projectbluefin/dakota/pull/2243)
+- chore(deps): update 6 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2255](https://github.com/projectbluefin/dakota/pull/2255)
+- chore(ci): remove retired bonedigger floating-tag exemption by [@​castrojo](https://github.com/castrojo) in [#2266](https://github.com/projectbluefin/dakota/pull/2266)
+- chore(deps): update taiki-e/install-action digest to 72c3ce8 by [@​mergeraptor](https://github.com/mergeraptor) in [#2265](https://github.com/projectbluefin/dakota/pull/2265)
+- feat(bluefin): add opt-in Btrfs zstd compression by [@​TB516](https://github.com/TB516) in [#1857](https://github.com/projectbluefin/dakota/pull/1857)
+- fix(kernel): disable SND_PCSP so it cannot steal ALSA card 0 by [@​castrojo](https://github.com/castrojo) in [#2247](https://github.com/projectbluefin/dakota/pull/2247)
+- fix(graphics): expose host Vulkan and EGL manifests on standard XDG paths by [@​castrojo](https://github.com/castrojo) in [#2256](https://github.com/projectbluefin/dakota/pull/2256)
+- fix(oci): pre-build man-db cache and generate /var tmpfiles.d rules by [@​castrojo](https://github.com/castrojo) in [#2233](https://github.com/projectbluefin/dakota/pull/2233)
+- chore(deps): update taiki-e/install-action digest to fa9a249 by [@​mergeraptor](https://github.com/mergeraptor) in [#2249](https://github.com/projectbluefin/dakota/pull/2249)
+- feat(p11-kit): ship the user server units for Flatpak smart card access by [@​pedrohqb](https://github.com/pedrohqb) in [#2040](https://github.com/projectbluefin/dakota/pull/2040)
+- feat(evolution-ews): ship the EWS and Microsoft 365 backends for GNOME Calendar by [@​pedrohqb](https://github.com/pedrohqb) in [#2041](https://github.com/projectbluefin/dakota/pull/2041)
+- fix(desktop): drop duplicate Ghostty Nautilus menu entry (#2237) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2244](https://github.com/projectbluefin/dakota/pull/2244)
+- feat(sysext): add Docker and Developer Tools extensions by [@​castrojo](https://github.com/castrojo) in [#2206](https://github.com/projectbluefin/dakota/pull/2206)
+- ci: test updates from stable in pr-test by [@​ahmedadan](https://github.com/ahmedadan) in [#2241](https://github.com/projectbluefin/dakota/pull/2241)
+- fix(bluefin): create local bin directories on fresh installs (#2005) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2227](https://github.com/projectbluefin/dakota/pull/2227)
+- chore(deps): update taiki-e/install-action digest to f3a5dec by [@​mergeraptor](https://github.com/mergeraptor) in [#2239](https://github.com/projectbluefin/dakota/pull/2239)
+- fix(bluefin): let common's rotator own wallpaper rotation (#2214) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2226](https://github.com/projectbluefin/dakota/pull/2226)
+- fix(desktop): add gnome-software shim forwarding to Bazaar by [@​castrojo](https://github.com/castrojo) in [#2219](https://github.com/projectbluefin/dakota/pull/2219)
+- chore(homebrew): remove duplicate dakota-fonts.Brewfile override by [@​castrojo](https://github.com/castrojo) in [#2218](https://github.com/projectbluefin/dakota/pull/2218)
+- revert(ci): drop boot-test, infra reruns and failure alerts by [@​ahmedadan](https://github.com/ahmedadan) in [#2240](https://github.com/projectbluefin/dakota/pull/2240)
+- ci: open one alert issue per failing scheduled workflow (#1927) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2232](https://github.com/projectbluefin/dakota/pull/2232)
+- ci(e2e): add installed bootc lifecycle upgrade/rollback test (#1926) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2231](https://github.com/projectbluefin/dakota/pull/2231)
+- ci: auto-rerun failed jobs only on known infra signatures (#1925) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2230](https://github.com/projectbluefin/dakota/pull/2230)
+- ci(pr): add serial boot contract gate for :pr-N images (#1924) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2229](https://github.com/projectbluefin/dakota/pull/2229)
+- ci(sbom): publish SPDX referrers for gaming images (#1409) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2228](https://github.com/projectbluefin/dakota/pull/2228)
+- chore(deps): update 2 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2234](https://github.com/projectbluefin/dakota/pull/2234)
+- chore(deps): update common: 26.12.1-0 -> 26.12.2-0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2216](https://github.com/projectbluefin/dakota/pull/2216)
+- chore(deps): update taiki-e/install-action digest to 4fead11 by [@​mergeraptor](https://github.com/mergeraptor) in [#2215](https://github.com/projectbluefin/dakota/pull/2215)
+- feat(bluefin): ship static qemu-user and binfmt.d rules by [@​castrojo](https://github.com/castrojo) in [#2196](https://github.com/projectbluefin/dakota/pull/2196)
+- feat(bluefin): add waypipe for Wayland forwarding by [@​castrojo](https://github.com/castrojo) in [#2195](https://github.com/projectbluefin/dakota/pull/2195)
+- chore(ci): rename daily-iso to Build ISO and schedule weekly testing by [@​castrojo](https://github.com/castrojo) in [#2191](https://github.com/projectbluefin/dakota/pull/2191)
+- fix(packaging): disable dead bootc units by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2212](https://github.com/projectbluefin/dakota/pull/2212)
+- fix(bluefin): disable legacy cups-lpd.socket by default by [@​castrojo](https://github.com/castrojo) in [#2179](https://github.com/projectbluefin/dakota/pull/2179)
+- chore(dash-to-dock): update source to ubuntu/dash-to-dock by [@​castrojo](https://github.com/castrojo) in [#2213](https://github.com/projectbluefin/dakota/pull/2213)
+- fix(gnome-build-meta): drop duplicate nm-openvpn sysusers file by [@​castrojo](https://github.com/castrojo) in [#2183](https://github.com/projectbluefin/dakota/pull/2183)
+- fix(migrate-var-home-passwd): migrate users when root is already migrated by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2209](https://github.com/projectbluefin/dakota/pull/2209)
+- fix(os-release): report IMAGE_REF as unverified until signatures are enforced by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2211](https://github.com/projectbluefin/dakota/pull/2211)
+- fix(ci): run test_incus_packaging in just validate by [@​castrojo](https://github.com/castrojo) in [#2182](https://github.com/projectbluefin/dakota/pull/2182)
+- fix(build): remove broken generate_cargo_sources.py and document cargo2 tracking by [@​castrojo](https://github.com/castrojo) in [#2180](https://github.com/projectbluefin/dakota/pull/2180)
+- fix(ci): include files/** and staged scripts in build push paths by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2210](https://github.com/projectbluefin/dakota/pull/2210)
+- fix(iso): resolve symlinks before hardlinking blobs in fix-layout.py by [@​castrojo](https://github.com/castrojo) in [#2181](https://github.com/projectbluefin/dakota/pull/2181)
+- fix(audio): create /var/lib/alsa via tmpfiles.d so alsactl persists state by [@​castrojo](https://github.com/castrojo) in [#2185](https://github.com/projectbluefin/dakota/pull/2185)
+- fix(printing): skip annotations without appearance streams in pdftopdf by [@​castrojo](https://github.com/castrojo) in [#2184](https://github.com/projectbluefin/dakota/pull/2184)
+- chore(deps): update bootc: v1.17.6-0 -> v1.17.7-0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2207](https://github.com/projectbluefin/dakota/pull/2207)
+- chore(deps): update taiki-e/install-action digest to cb21635 by [@​mergeraptor](https://github.com/mergeraptor) in [#2205](https://github.com/projectbluefin/dakota/pull/2205)
+- fix(sysext): let users read the NVIDIA runtime bootc mounts by [@​ahmedadan](https://github.com/ahmedadan) in [#2204](https://github.com/projectbluefin/dakota/pull/2204)
+- fix(sysext): keep nouveau off cards the NVIDIA images support by [@​ahmedadan](https://github.com/ahmedadan) in [#2203](https://github.com/projectbluefin/dakota/pull/2203)
+- chore(deps): update chairlift v26.12.10 -> v26.12.11 by [@​mergeraptor](https://github.com/mergeraptor) in [#2202](https://github.com/projectbluefin/dakota/pull/2202)
+- chore: remove snapd, buildstream2, and bootc-integration-tests from base image by [@​d0s1s](https://github.com/d0s1s) in [#2175](https://github.com/projectbluefin/dakota/pull/2175)
+- fix(boot): silence non-fatal kernel errors before Plymouth by [@​d0s1s](https://github.com/d0s1s) in [#2159](https://github.com/projectbluefin/dakota/pull/2159)
+- fix(sysext): give the bridge element grep for its install check by [@​ahmedadan](https://github.com/ahmedadan) in [#2201](https://github.com/projectbluefin/dakota/pull/2201)
+- feat(sysext): migrate all four native editions through a bootstrap by [@​ahmedadan](https://github.com/ahmedadan) in [#2200](https://github.com/projectbluefin/dakota/pull/2200)
+- feat(sysext): prefetch selected apps and defer VM changes to reboot by [@​ahmedadan](https://github.com/ahmedadan) in [#2199](https://github.com/projectbluefin/dakota/pull/2199)
+- fix(sysext): restore Gaming Mode and controller support on both kernels by [@​ahmedadan](https://github.com/ahmedadan) in [#2197](https://github.com/projectbluefin/dakota/pull/2197)
+- chore(deps): update 6 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2193](https://github.com/projectbluefin/dakota/pull/2193)
+- chore(deps): update 2 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2188](https://github.com/projectbluefin/dakota/pull/2188)
+- chore(deps): update taiki-e/install-action digest to 8ec25d6 by [@​mergeraptor](https://github.com/mergeraptor) in [#2190](https://github.com/projectbluefin/dakota/pull/2190)
+- ci(iso): generate and upload torrent files for daily live ISOs by [@​castrojo](https://github.com/castrojo) in [#2084](https://github.com/projectbluefin/dakota/pull/2084)
+- fix(bluefin): track common weekly release tags by [@​castrojo](https://github.com/castrojo) in [#2144](https://github.com/projectbluefin/dakota/pull/2144)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#2178](https://github.com/projectbluefin/dakota/pull/2178)
+- fix(bluefin): pin blur-my-shell to v78 by [@​castrojo](https://github.com/castrojo) in [#2177](https://github.com/projectbluefin/dakota/pull/2177)
+- fix(bluefin): use fdsdk Go and RELEASE version for Syncthing by [@​castrojo](https://github.com/castrojo) in [#2172](https://github.com/projectbluefin/dakota/pull/2172)
+- chore(deps): update 3 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2168](https://github.com/projectbluefin/dakota/pull/2168)
+- chore(bst): remove orphaned jetbrains-mono elements by [@​castrojo](https://github.com/castrojo) in [#2169](https://github.com/projectbluefin/dakota/pull/2169)
+- chore(ci): remove unused render_card.py, sbom_diff.py, and test_render_card.py by [@​castrojo](https://github.com/castrojo) in [#2170](https://github.com/projectbluefin/dakota/pull/2170)
+- chore: remove unreferenced fakecap.c and run-testsuite.yml by [@​castrojo](https://github.com/castrojo) in [#2171](https://github.com/projectbluefin/dakota/pull/2171)
+- fix(ujust): fix heredoc injection and recipe bugs in default.just by [@​castrojo](https://github.com/castrojo) in [#2173](https://github.com/projectbluefin/dakota/pull/2173)
+- fix(extensions): stop leaking files/dconf into custom-command-menu by [@​castrojo](https://github.com/castrojo) in [#2174](https://github.com/projectbluefin/dakota/pull/2174)
+- feat(gaming): remove Feral GameMode, wire Steam session hooks by [@​ahmedadan](https://github.com/ahmedadan) in [#2165](https://github.com/projectbluefin/dakota/pull/2165)
+- fix(release): use the promoted source for stable tags and ISOs by [@​ahmedadan](https://github.com/ahmedadan) in [#2166](https://github.com/projectbluefin/dakota/pull/2166)
+- chore(deps): update 5 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2156](https://github.com/projectbluefin/dakota/pull/2156)
+- chore(deps): update oras-project/setup-oras action to v2.0.5 by [@​mergeraptor](https://github.com/mergeraptor) in [#2158](https://github.com/projectbluefin/dakota/pull/2158)
+- chore(deps): update taiki-e/install-action digest to 501bf35 by [@​mergeraptor](https://github.com/mergeraptor) in [#2153](https://github.com/projectbluefin/dakota/pull/2153)
+- chore(ujust): remove outdated kargs recipe by [@​castrojo](https://github.com/castrojo) in [#2152](https://github.com/projectbluefin/dakota/pull/2152)
+- chore(deps): update sdl-gamecontrollerdb 7593c5fe37f730b9a0dba7f60e1cb2d22ee6e4de -> f0e9ec465dd6b976c34ce20bde27a149a1815926 by [@​mergeraptor](https://github.com/mergeraptor) in [#2147](https://github.com/projectbluefin/dakota/pull/2147)
+- fix(incus): load nbd on demand instead of at boot by [@​ahmedadan](https://github.com/ahmedadan) in [#2146](https://github.com/projectbluefin/dakota/pull/2146)
+- chore(ujust): remove vestigial devmode, IDE, and flutter recipes by [@​castrojo](https://github.com/castrojo) in [#2139](https://github.com/projectbluefin/dakota/pull/2139)
+- chore(deps): update NVIDIA sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2137](https://github.com/projectbluefin/dakota/pull/2137)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#2106](https://github.com/projectbluefin/dakota/pull/2106)
+- chore(deps): update bluefin-bling extensions to v26.12.2 by [@​mergeraptor](https://github.com/mergeraptor) in [#2126](https://github.com/projectbluefin/dakota/pull/2126)
+- chore(deps): update 8 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2123](https://github.com/projectbluefin/dakota/pull/2123)
+- fix(flatpak): restore secret storage with GNOME’s oo7 rollback by [@​ahmedadan](https://github.com/ahmedadan) in [#2105](https://github.com/projectbluefin/dakota/pull/2105)
+- fix(incus): stop containers before the daemon shuts down by [@​ahmedadan](https://github.com/ahmedadan) in [#2104](https://github.com/projectbluefin/dakota/pull/2104)
+- feat(iso): install on used disks, add passphrase unlock, fix live login by [@​ahmedadan](https://github.com/ahmedadan) in [#2082](https://github.com/projectbluefin/dakota/pull/2082)
+- chore(deps): update 5 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2101](https://github.com/projectbluefin/dakota/pull/2101)
+- fix(iso): block sleep during install, add basic graphics entry by [@​ahmedadan](https://github.com/ahmedadan) in [#2100](https://github.com/projectbluefin/dakota/pull/2100)
+- chore(deps): update taiki-e/install-action digest to 6b1983e by [@​mergeraptor](https://github.com/mergeraptor) in [#2066](https://github.com/projectbluefin/dakota/pull/2066)
+- chore(deps): update NVIDIA sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2094](https://github.com/projectbluefin/dakota/pull/2094)
+- chore(deps): update 3 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2093](https://github.com/projectbluefin/dakota/pull/2093)
+- chore(deps): update core junctions (gnome-build-meta + freedesktop-sdk) by [@​mergeraptor](https://github.com/mergeraptor) in [#2092](https://github.com/projectbluefin/dakota/pull/2092)
+- chore(deps): update 5 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2076](https://github.com/projectbluefin/dakota/pull/2076)
+- chore(deps): track bluefin-bling release archives with Renovate by [@​castrojo](https://github.com/castrojo) in [#1983](https://github.com/projectbluefin/dakota/pull/1983)
+- chore(deps): update taiki-e/install-action digest to 2e53f20 by [@​mergeraptor](https://github.com/mergeraptor) in [#2282](https://github.com/projectbluefin/dakota/pull/2282)
+- chore(deps): update 7 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2277](https://github.com/projectbluefin/dakota/pull/2277)
+- feat(sysext): add vendor compute sysexts (amd-rocm, intel-oneapi, 3-tier nvidia) by [@​castrojo](https://github.com/castrojo) in [#2278](https://github.com/projectbluefin/dakota/pull/2278)
+- chore(deps): track bluefin-bling release archives in track-bst-sources by [@​castrojo](https://github.com/castrojo) in [#2279](https://github.com/projectbluefin/dakota/pull/2279)
+- fix(fstrim): ship and enable weekly TRIM timer (#1536) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2261](https://github.com/projectbluefin/dakota/pull/2261)
+- chore(deps): update taiki-e/install-action digest to fe39cc1 by [@​mergeraptor](https://github.com/mergeraptor) in [#2274](https://github.com/projectbluefin/dakota/pull/2274)
+- fix(sysext): make updates and migration recover from failures by [@​ahmedadan](https://github.com/ahmedadan) in [#2275](https://github.com/projectbluefin/dakota/pull/2275)
+- fix(ownership): fail closed on damaged OCI metadata and tar inputs (#2236) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2243](https://github.com/projectbluefin/dakota/pull/2243)
+- chore(deps): update 6 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2255](https://github.com/projectbluefin/dakota/pull/2255)
+- chore(ci): remove retired bonedigger floating-tag exemption by [@​castrojo](https://github.com/castrojo) in [#2266](https://github.com/projectbluefin/dakota/pull/2266)
+- chore(deps): update taiki-e/install-action digest to 72c3ce8 by [@​mergeraptor](https://github.com/mergeraptor) in [#2265](https://github.com/projectbluefin/dakota/pull/2265)
+- feat(bluefin): add opt-in Btrfs zstd compression by [@​TB516](https://github.com/TB516) in [#1857](https://github.com/projectbluefin/dakota/pull/1857)
+- fix(kernel): disable SND_PCSP so it cannot steal ALSA card 0 by [@​castrojo](https://github.com/castrojo) in [#2247](https://github.com/projectbluefin/dakota/pull/2247)
+- fix(graphics): expose host Vulkan and EGL manifests on standard XDG paths by [@​castrojo](https://github.com/castrojo) in [#2256](https://github.com/projectbluefin/dakota/pull/2256)
+- fix(oci): pre-build man-db cache and generate /var tmpfiles.d rules by [@​castrojo](https://github.com/castrojo) in [#2233](https://github.com/projectbluefin/dakota/pull/2233)
+- chore(deps): update taiki-e/install-action digest to fa9a249 by [@​mergeraptor](https://github.com/mergeraptor) in [#2249](https://github.com/projectbluefin/dakota/pull/2249)
+- feat(p11-kit): ship the user server units for Flatpak smart card access by [@​pedrohqb](https://github.com/pedrohqb) in [#2040](https://github.com/projectbluefin/dakota/pull/2040)
+- feat(evolution-ews): ship the EWS and Microsoft 365 backends for GNOME Calendar by [@​pedrohqb](https://github.com/pedrohqb) in [#2041](https://github.com/projectbluefin/dakota/pull/2041)
+- fix(desktop): drop duplicate Ghostty Nautilus menu entry (#2237) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2244](https://github.com/projectbluefin/dakota/pull/2244)
+- feat(sysext): add Docker and Developer Tools extensions by [@​castrojo](https://github.com/castrojo) in [#2206](https://github.com/projectbluefin/dakota/pull/2206)
+- ci: test updates from stable in pr-test by [@​ahmedadan](https://github.com/ahmedadan) in [#2241](https://github.com/projectbluefin/dakota/pull/2241)
+- fix(bluefin): create local bin directories on fresh installs (#2005) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2227](https://github.com/projectbluefin/dakota/pull/2227)
+- chore(deps): update taiki-e/install-action digest to f3a5dec by [@​mergeraptor](https://github.com/mergeraptor) in [#2239](https://github.com/projectbluefin/dakota/pull/2239)
+- fix(bluefin): let common's rotator own wallpaper rotation (#2214) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2226](https://github.com/projectbluefin/dakota/pull/2226)
+- fix(desktop): add gnome-software shim forwarding to Bazaar by [@​castrojo](https://github.com/castrojo) in [#2219](https://github.com/projectbluefin/dakota/pull/2219)
+- chore(homebrew): remove duplicate dakota-fonts.Brewfile override by [@​castrojo](https://github.com/castrojo) in [#2218](https://github.com/projectbluefin/dakota/pull/2218)
+- revert(ci): drop boot-test, infra reruns and failure alerts by [@​ahmedadan](https://github.com/ahmedadan) in [#2240](https://github.com/projectbluefin/dakota/pull/2240)
+- ci: open one alert issue per failing scheduled workflow (#1927) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2232](https://github.com/projectbluefin/dakota/pull/2232)
+- ci(e2e): add installed bootc lifecycle upgrade/rollback test (#1926) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2231](https://github.com/projectbluefin/dakota/pull/2231)
+- ci: auto-rerun failed jobs only on known infra signatures (#1925) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2230](https://github.com/projectbluefin/dakota/pull/2230)
+- ci(pr): add serial boot contract gate for :pr-N images (#1924) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2229](https://github.com/projectbluefin/dakota/pull/2229)
+- ci(sbom): publish SPDX referrers for gaming images (#1409) by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2228](https://github.com/projectbluefin/dakota/pull/2228)
+- chore(deps): update 2 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2234](https://github.com/projectbluefin/dakota/pull/2234)
+- chore(deps): update common: 26.12.1-0 -> 26.12.2-0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2216](https://github.com/projectbluefin/dakota/pull/2216)
+- chore(deps): update taiki-e/install-action digest to 4fead11 by [@​mergeraptor](https://github.com/mergeraptor) in [#2215](https://github.com/projectbluefin/dakota/pull/2215)
+- feat(bluefin): ship static qemu-user and binfmt.d rules by [@​castrojo](https://github.com/castrojo) in [#2196](https://github.com/projectbluefin/dakota/pull/2196)
+- feat(bluefin): add waypipe for Wayland forwarding by [@​castrojo](https://github.com/castrojo) in [#2195](https://github.com/projectbluefin/dakota/pull/2195)
+- chore(ci): rename daily-iso to Build ISO and schedule weekly testing by [@​castrojo](https://github.com/castrojo) in [#2191](https://github.com/projectbluefin/dakota/pull/2191)
+- fix(packaging): disable dead bootc units by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2212](https://github.com/projectbluefin/dakota/pull/2212)
+- fix(bluefin): disable legacy cups-lpd.socket by default by [@​castrojo](https://github.com/castrojo) in [#2179](https://github.com/projectbluefin/dakota/pull/2179)
+- chore(dash-to-dock): update source to ubuntu/dash-to-dock by [@​castrojo](https://github.com/castrojo) in [#2213](https://github.com/projectbluefin/dakota/pull/2213)
+- fix(gnome-build-meta): drop duplicate nm-openvpn sysusers file by [@​castrojo](https://github.com/castrojo) in [#2183](https://github.com/projectbluefin/dakota/pull/2183)
+- fix(migrate-var-home-passwd): migrate users when root is already migrated by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2209](https://github.com/projectbluefin/dakota/pull/2209)
+- fix(os-release): report IMAGE_REF as unverified until signatures are enforced by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2211](https://github.com/projectbluefin/dakota/pull/2211)
+- fix(ci): run test_incus_packaging in just validate by [@​castrojo](https://github.com/castrojo) in [#2182](https://github.com/projectbluefin/dakota/pull/2182)
+- fix(build): remove broken generate_cargo_sources.py and document cargo2 tracking by [@​castrojo](https://github.com/castrojo) in [#2180](https://github.com/projectbluefin/dakota/pull/2180)
+- fix(ci): include files/** and staged scripts in build push paths by [@​HuntedRaven7](https://github.com/HuntedRaven7) in [#2210](https://github.com/projectbluefin/dakota/pull/2210)
+- fix(iso): resolve symlinks before hardlinking blobs in fix-layout.py by [@​castrojo](https://github.com/castrojo) in [#2181](https://github.com/projectbluefin/dakota/pull/2181)
+- fix(audio): create /var/lib/alsa via tmpfiles.d so alsactl persists state by [@​castrojo](https://github.com/castrojo) in [#2185](https://github.com/projectbluefin/dakota/pull/2185)
+- fix(printing): skip annotations without appearance streams in pdftopdf by [@​castrojo](https://github.com/castrojo) in [#2184](https://github.com/projectbluefin/dakota/pull/2184)
+- chore(deps): update bootc: v1.17.6-0 -> v1.17.7-0 by [@​mergeraptor](https://github.com/mergeraptor) in [#2207](https://github.com/projectbluefin/dakota/pull/2207)
+- chore(deps): update taiki-e/install-action digest to cb21635 by [@​mergeraptor](https://github.com/mergeraptor) in [#2205](https://github.com/projectbluefin/dakota/pull/2205)
+- fix(sysext): let users read the NVIDIA runtime bootc mounts by [@​ahmedadan](https://github.com/ahmedadan) in [#2204](https://github.com/projectbluefin/dakota/pull/2204)
+- fix(sysext): keep nouveau off cards the NVIDIA images support by [@​ahmedadan](https://github.com/ahmedadan) in [#2203](https://github.com/projectbluefin/dakota/pull/2203)
+- chore(deps): update chairlift v26.12.10 -> v26.12.11 by [@​mergeraptor](https://github.com/mergeraptor) in [#2202](https://github.com/projectbluefin/dakota/pull/2202)
+- chore: remove snapd, buildstream2, and bootc-integration-tests from base image by [@​d0s1s](https://github.com/d0s1s) in [#2175](https://github.com/projectbluefin/dakota/pull/2175)
+- fix(boot): silence non-fatal kernel errors before Plymouth by [@​d0s1s](https://github.com/d0s1s) in [#2159](https://github.com/projectbluefin/dakota/pull/2159)
+- fix(sysext): give the bridge element grep for its install check by [@​ahmedadan](https://github.com/ahmedadan) in [#2201](https://github.com/projectbluefin/dakota/pull/2201)
+- feat(sysext): migrate all four native editions through a bootstrap by [@​ahmedadan](https://github.com/ahmedadan) in [#2200](https://github.com/projectbluefin/dakota/pull/2200)
+- feat(sysext): prefetch selected apps and defer VM changes to reboot by [@​ahmedadan](https://github.com/ahmedadan) in [#2199](https://github.com/projectbluefin/dakota/pull/2199)
+- fix(sysext): restore Gaming Mode and controller support on both kernels by [@​ahmedadan](https://github.com/ahmedadan) in [#2197](https://github.com/projectbluefin/dakota/pull/2197)
+- chore(deps): update 6 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2193](https://github.com/projectbluefin/dakota/pull/2193)
+- chore(deps): update 2 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2188](https://github.com/projectbluefin/dakota/pull/2188)
+- chore(deps): update taiki-e/install-action digest to 8ec25d6 by [@​mergeraptor](https://github.com/mergeraptor) in [#2190](https://github.com/projectbluefin/dakota/pull/2190)
+- ci(iso): generate and upload torrent files for daily live ISOs by [@​castrojo](https://github.com/castrojo) in [#2084](https://github.com/projectbluefin/dakota/pull/2084)
+- fix(bluefin): track common weekly release tags by [@​castrojo](https://github.com/castrojo) in [#2144](https://github.com/projectbluefin/dakota/pull/2144)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#2178](https://github.com/projectbluefin/dakota/pull/2178)
+- fix(bluefin): pin blur-my-shell to v78 by [@​castrojo](https://github.com/castrojo) in [#2177](https://github.com/projectbluefin/dakota/pull/2177)
+- fix(bluefin): use fdsdk Go and RELEASE version for Syncthing by [@​castrojo](https://github.com/castrojo) in [#2172](https://github.com/projectbluefin/dakota/pull/2172)
+- chore(deps): update 3 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2168](https://github.com/projectbluefin/dakota/pull/2168)
+- chore(bst): remove orphaned jetbrains-mono elements by [@​castrojo](https://github.com/castrojo) in [#2169](https://github.com/projectbluefin/dakota/pull/2169)
+- chore(ci): remove unused render_card.py, sbom_diff.py, and test_render_card.py by [@​castrojo](https://github.com/castrojo) in [#2170](https://github.com/projectbluefin/dakota/pull/2170)
+- chore: remove unreferenced fakecap.c and run-testsuite.yml by [@​castrojo](https://github.com/castrojo) in [#2171](https://github.com/projectbluefin/dakota/pull/2171)
+- fix(ujust): fix heredoc injection and recipe bugs in default.just by [@​castrojo](https://github.com/castrojo) in [#2173](https://github.com/projectbluefin/dakota/pull/2173)
+- fix(extensions): stop leaking files/dconf into custom-command-menu by [@​castrojo](https://github.com/castrojo) in [#2174](https://github.com/projectbluefin/dakota/pull/2174)
+- feat(gaming): remove Feral GameMode, wire Steam session hooks by [@​ahmedadan](https://github.com/ahmedadan) in [#2165](https://github.com/projectbluefin/dakota/pull/2165)
+- fix(release): use the promoted source for stable tags and ISOs by [@​ahmedadan](https://github.com/ahmedadan) in [#2166](https://github.com/projectbluefin/dakota/pull/2166)
+- chore(deps): update 5 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2156](https://github.com/projectbluefin/dakota/pull/2156)
+- chore(deps): update oras-project/setup-oras action to v2.0.5 by [@​mergeraptor](https://github.com/mergeraptor) in [#2158](https://github.com/projectbluefin/dakota/pull/2158)
+- chore(deps): update taiki-e/install-action digest to 501bf35 by [@​mergeraptor](https://github.com/mergeraptor) in [#2153](https://github.com/projectbluefin/dakota/pull/2153)
+- chore(ujust): remove outdated kargs recipe by [@​castrojo](https://github.com/castrojo) in [#2152](https://github.com/projectbluefin/dakota/pull/2152)
+- chore(deps): update sdl-gamecontrollerdb 7593c5fe37f730b9a0dba7f60e1cb2d22ee6e4de -> f0e9ec465dd6b976c34ce20bde27a149a1815926 by [@​mergeraptor](https://github.com/mergeraptor) in [#2147](https://github.com/projectbluefin/dakota/pull/2147)
+- fix(incus): load nbd on demand instead of at boot by [@​ahmedadan](https://github.com/ahmedadan) in [#2146](https://github.com/projectbluefin/dakota/pull/2146)
+- chore(ujust): remove vestigial devmode, IDE, and flutter recipes by [@​castrojo](https://github.com/castrojo) in [#2139](https://github.com/projectbluefin/dakota/pull/2139)
+- chore(deps): update NVIDIA sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2137](https://github.com/projectbluefin/dakota/pull/2137)
+- chore(deps): update github-actions (non-major) by [@​mergeraptor](https://github.com/mergeraptor) in [#2106](https://github.com/projectbluefin/dakota/pull/2106)
+- chore(deps): update bluefin-bling extensions to v26.12.2 by [@​mergeraptor](https://github.com/mergeraptor) in [#2126](https://github.com/projectbluefin/dakota/pull/2126)
+- chore(deps): update 8 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2123](https://github.com/projectbluefin/dakota/pull/2123)
+- fix(flatpak): restore secret storage with GNOME’s oo7 rollback by [@​ahmedadan](https://github.com/ahmedadan) in [#2105](https://github.com/projectbluefin/dakota/pull/2105)
+- fix(incus): stop containers before the daemon shuts down by [@​ahmedadan](https://github.com/ahmedadan) in [#2104](https://github.com/projectbluefin/dakota/pull/2104)
+- feat(iso): install on used disks, add passphrase unlock, fix live login by [@​ahmedadan](https://github.com/ahmedadan) in [#2082](https://github.com/projectbluefin/dakota/pull/2082)
+- chore(deps): update 5 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2101](https://github.com/projectbluefin/dakota/pull/2101)
+- fix(iso): block sleep during install, add basic graphics entry by [@​ahmedadan](https://github.com/ahmedadan) in [#2100](https://github.com/projectbluefin/dakota/pull/2100)
+- chore(deps): update taiki-e/install-action digest to 6b1983e by [@​mergeraptor](https://github.com/mergeraptor) in [#2066](https://github.com/projectbluefin/dakota/pull/2066)
+- chore(deps): update NVIDIA sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2094](https://github.com/projectbluefin/dakota/pull/2094)
+- chore(deps): update 3 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2093](https://github.com/projectbluefin/dakota/pull/2093)
+- chore(deps): update core junctions (gnome-build-meta + freedesktop-sdk) by [@​mergeraptor](https://github.com/mergeraptor) in [#2092](https://github.com/projectbluefin/dakota/pull/2092)
+- chore(deps): update 5 BuildStream sources by [@​mergeraptor](https://github.com/mergeraptor) in [#2076](https://github.com/projectbluefin/dakota/pull/2076)
+- chore(deps): track bluefin-bling release archives with Renovate by [@​castrojo](https://github.com/castrojo) in [#1983](https://github.com/projectbluefin/dakota/pull/1983)
+
+---
+
+## Bot Activity
+
+**Automation Percentage:** 34.6% (233 bot PRs out of 673 total PRs)
+
+| Repository | Bot PRs | % of Total |
+|------------|---------|------------|
+| bluefin-lts | 56 | 8.3% |
+| bluefin | 41 | 6.1% |
+| documentation | 6 | 0.9% |
+| common | 1 | 0.1% |
+
+<details>
+<summary>View bot activity details</summary>
+
+- fix(just): say when Secure Boot key setup fails instead of reporting success by [@​arteeh-bot](https://github.com/arteeh-bot) in [projectbluefin/common#2003](https://github.com/projectbluefin/common/pull/2003)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 5337fda by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5348](https://github.com/ublue-os/bluefin/pull/5348)
+- chore(deps): update system_files/shared/usr/share/gnome-shell/extensions/blur-my-shell@aunetx digest to a5c1e7f by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5296](https://github.com/ublue-os/bluefin/pull/5296)
+- chore(deps): update dependency projectbluefin/chairlift to v26.12.11 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5314](https://github.com/ublue-os/bluefin/pull/5314)
+- chore(deps): update dependency micheleg/dash-to-dock to v111 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5315](https://github.com/ublue-os/bluefin/pull/5315)
+- chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to f125ff4 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5321](https://github.com/ublue-os/bluefin/pull/5321)
+- chore(deps): update softprops/action-gh-release digest to 4b16ca3 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5323](https://github.com/ublue-os/bluefin/pull/5323)
+- chore(deps): update oras-project/setup-oras action to v2.0.5 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5334](https://github.com/ublue-os/bluefin/pull/5334)
+- chore(deps): update ghcr.io/sigstore/cosign/cosign docker tag to v3.1.7 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5336](https://github.com/ublue-os/bluefin/pull/5336)
+- chore(deps): update dependency sigstore/cosign to v3.1.7 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5337](https://github.com/ublue-os/bluefin/pull/5337)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 7b7b87f by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5341](https://github.com/ublue-os/bluefin/pull/5341)
+- chore(deps): update actions/setup-node action to v7.2.0 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5281](https://github.com/ublue-os/bluefin/pull/5281)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to ba6a654 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5335](https://github.com/ublue-os/bluefin/pull/5335)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to f68262a by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5333](https://github.com/ublue-os/bluefin/pull/5333)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to dfcc64b by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5332](https://github.com/ublue-os/bluefin/pull/5332)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to d007428 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5331](https://github.com/ublue-os/bluefin/pull/5331)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to a079104 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5328](https://github.com/ublue-os/bluefin/pull/5328)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 740a15a by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5326](https://github.com/ublue-os/bluefin/pull/5326)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 0019fe8 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5325](https://github.com/ublue-os/bluefin/pull/5325)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 68f3fd7 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5316](https://github.com/ublue-os/bluefin/pull/5316)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 0a6cb83 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5312](https://github.com/ublue-os/bluefin/pull/5312)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to dc18afc by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5300](https://github.com/ublue-os/bluefin/pull/5300)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to c9a138c by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5295](https://github.com/ublue-os/bluefin/pull/5295)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to b79dfcc by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5294](https://github.com/ublue-os/bluefin/pull/5294)
+- chore(deps): update ghcr.io/sigstore/cosign/cosign docker tag to v3.1.6 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5280](https://github.com/ublue-os/bluefin/pull/5280)
+- chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to 24e334c by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5282](https://github.com/ublue-os/bluefin/pull/5282)
+- chore(deps): update system_files/shared/usr/share/gnome-shell/extensions/blur-my-shell@aunetx digest to dbb03b6 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5275](https://github.com/ublue-os/bluefin/pull/5275)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 72a6e7c by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5289](https://github.com/ublue-os/bluefin/pull/5289)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to a5bd311 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5288](https://github.com/ublue-os/bluefin/pull/5288)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 04f6110 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5287](https://github.com/ublue-os/bluefin/pull/5287)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to dc8cb79 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5286](https://github.com/ublue-os/bluefin/pull/5286)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 0f8428d by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5284](https://github.com/ublue-os/bluefin/pull/5284)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 716bf8d by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5283](https://github.com/ublue-os/bluefin/pull/5283)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:44 docker digest to ead0e3a by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5278](https://github.com/ublue-os/bluefin/pull/5278)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to b4b9902 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5277](https://github.com/ublue-os/bluefin/pull/5277)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:44 docker digest to 96c4e40 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5269](https://github.com/ublue-os/bluefin/pull/5269)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to ba67d71 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5268](https://github.com/ublue-os/bluefin/pull/5268)
+- chore(deps): update system_files/shared/usr/share/gnome-shell/extensions/blur-my-shell@aunetx digest to 8fc7bc6 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5262](https://github.com/ublue-os/bluefin/pull/5262)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:44 docker digest to 8f2fdc2 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5266](https://github.com/ublue-os/bluefin/pull/5266)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 322c616 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5265](https://github.com/ublue-os/bluefin/pull/5265)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:44 docker digest to bbbc3ed by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5259](https://github.com/ublue-os/bluefin/pull/5259)
+- chore(deps): update ghcr.io/ublue-os/silverblue-main:45 docker digest to 34930ce by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin#5258](https://github.com/ublue-os/bluefin/pull/5258)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 74d536b by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2390](https://github.com/ublue-os/bluefin-lts/pull/2390)
+- chore(deps): update taiki-e/install-action digest to 27118d2 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2389](https://github.com/ublue-os/bluefin-lts/pull/2389)
+- chore(deps): update taiki-e/install-action digest to ac7e159 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2388](https://github.com/ublue-os/bluefin-lts/pull/2388)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to dc17cfc by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2387](https://github.com/ublue-os/bluefin-lts/pull/2387)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to c9fed9c by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2386](https://github.com/ublue-os/bluefin-lts/pull/2386)
+- chore(deps): update taiki-e/install-action digest to 84abd21 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2385](https://github.com/ublue-os/bluefin-lts/pull/2385)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 046a676 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2382](https://github.com/ublue-os/bluefin-lts/pull/2382)
+- chore(deps): update taiki-e/install-action digest to 5f88fe3 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2381](https://github.com/ublue-os/bluefin-lts/pull/2381)
+- chore(deps): update taiki-e/install-action digest to d487877 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2379](https://github.com/ublue-os/bluefin-lts/pull/2379)
+- chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to 4f76d18 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2378](https://github.com/ublue-os/bluefin-lts/pull/2378)
+- chore(deps): update taiki-e/install-action digest to eaf2f5d by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2377](https://github.com/ublue-os/bluefin-lts/pull/2377)
+- chore(deps): update taiki-e/install-action digest to eab514b by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2376](https://github.com/ublue-os/bluefin-lts/pull/2376)
+- chore(deps): update taiki-e/install-action digest to 06f32aa by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2375](https://github.com/ublue-os/bluefin-lts/pull/2375)
+- chore(deps): update taiki-e/install-action digest to 1a29f74 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2374](https://github.com/ublue-os/bluefin-lts/pull/2374)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 0832f44 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2373](https://github.com/ublue-os/bluefin-lts/pull/2373)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 2784fca by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2372](https://github.com/ublue-os/bluefin-lts/pull/2372)
+- chore(deps): update taiki-e/install-action digest to 739d34c by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2371](https://github.com/ublue-os/bluefin-lts/pull/2371)
+- chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to f125ff4 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2370](https://github.com/ublue-os/bluefin-lts/pull/2370)
+- chore(deps): update taiki-e/install-action digest to e56971e by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2369](https://github.com/ublue-os/bluefin-lts/pull/2369)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 08fde33 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2368](https://github.com/ublue-os/bluefin-lts/pull/2368)
+- chore(deps): update taiki-e/install-action digest to 09c9a90 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2367](https://github.com/ublue-os/bluefin-lts/pull/2367)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to a3d83c6 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2366](https://github.com/ublue-os/bluefin-lts/pull/2366)
+- chore(deps): update dependency sigstore/cosign to v3.1.7 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2364](https://github.com/ublue-os/bluefin-lts/pull/2364)
+- chore(deps): update oras-project/setup-oras action to v2.0.5 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2362](https://github.com/ublue-os/bluefin-lts/pull/2362)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 349d1ad by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2361](https://github.com/ublue-os/bluefin-lts/pull/2361)
+- chore(deps): update taiki-e/install-action digest to ff851e2 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2360](https://github.com/ublue-os/bluefin-lts/pull/2360)
+- chore(deps): update taiki-e/install-action digest to b25f753 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2359](https://github.com/ublue-os/bluefin-lts/pull/2359)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to cfff18f by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2357](https://github.com/ublue-os/bluefin-lts/pull/2357)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 4e576f5 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2356](https://github.com/ublue-os/bluefin-lts/pull/2356)
+- chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to 76e03a8 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2355](https://github.com/ublue-os/bluefin-lts/pull/2355)
+- chore(deps): update taiki-e/install-action digest to a86ccf9 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2354](https://github.com/ublue-os/bluefin-lts/pull/2354)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to bfabb3b by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2353](https://github.com/ublue-os/bluefin-lts/pull/2353)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to b703df3 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2350](https://github.com/ublue-os/bluefin-lts/pull/2350)
+- chore(deps): update taiki-e/install-action digest to b6ef014 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2349](https://github.com/ublue-os/bluefin-lts/pull/2349)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 3a97cc2 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2345](https://github.com/ublue-os/bluefin-lts/pull/2345)
+- chore(deps): update taiki-e/install-action digest to 0ceaefc by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2344](https://github.com/ublue-os/bluefin-lts/pull/2344)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 1fd3cdb by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2343](https://github.com/ublue-os/bluefin-lts/pull/2343)
+- chore(deps): update taiki-e/install-action digest to a70f8e9 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2339](https://github.com/ublue-os/bluefin-lts/pull/2339)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to d755c5d by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2337](https://github.com/ublue-os/bluefin-lts/pull/2337)
+- chore(deps): update taiki-e/install-action digest to e19b5ac by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2328](https://github.com/ublue-os/bluefin-lts/pull/2328)
+- chore(deps): update taiki-e/install-action digest to 587bed6 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2326](https://github.com/ublue-os/bluefin-lts/pull/2326)
+- chore(deps): update taiki-e/install-action digest to 9035cb1 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2321](https://github.com/ublue-os/bluefin-lts/pull/2321)
+- chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to 24e334c by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2319](https://github.com/ublue-os/bluefin-lts/pull/2319)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to cc7d400 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2318](https://github.com/ublue-os/bluefin-lts/pull/2318)
+- chore(deps): update taiki-e/install-action digest to c3f3879 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2316](https://github.com/ublue-os/bluefin-lts/pull/2316)
+- chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to ccd8c43 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2315](https://github.com/ublue-os/bluefin-lts/pull/2315)
+- chore(deps): update taiki-e/install-action digest to 3942e97 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2314](https://github.com/ublue-os/bluefin-lts/pull/2314)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 2e22ccb by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2312](https://github.com/ublue-os/bluefin-lts/pull/2312)
+- chore(deps): update system_files/usr/share/gnome-shell/extensions/dash-to-dock@micxgx.gmail.com digest to 2532a8b by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2301](https://github.com/ublue-os/bluefin-lts/pull/2301)
+- chore(deps): update system_files/usr/share/gnome-shell/extensions/blur-my-shell@aunetx digest to 8fc7bc6 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2300](https://github.com/ublue-os/bluefin-lts/pull/2300)
+- chore(deps): update system_files/usr/share/gnome-shell/extensions/dash-to-dock@micxgx.gmail.com digest to 5a52d0f by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2299](https://github.com/ublue-os/bluefin-lts/pull/2299)
+- chore(deps): update system_files/usr/share/gnome-shell/extensions/blur-my-shell@aunetx digest to 418a2b1 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2296](https://github.com/ublue-os/bluefin-lts/pull/2296)
+- chore(deps): update actions/setup-node digest to 8fccf15 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2298](https://github.com/ublue-os/bluefin-lts/pull/2298)
+- chore(deps): update cgr.dev/chainguard/wolfi-base:latest docker digest to 37b0731 by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2297](https://github.com/ublue-os/bluefin-lts/pull/2297)
+- chore(deps): update taiki-e/install-action digest to b9aefed by [@​ubot-7274](https://github.com/ubot-7274) in [ublue-os/bluefin-lts#2293](https://github.com/ublue-os/bluefin-lts/pull/2293)
+- promote: main → lts by [@​github-actions](https://github.com/github-actions) in [ublue-os/bluefin-lts#2273](https://github.com/ublue-os/bluefin-lts/pull/2273)
+- docs: clarify how each Bluefin version is signed on the Donations page by [@​arteeh-bot](https://github.com/arteeh-bot) in [projectbluefin/documentation#2143](https://github.com/projectbluefin/documentation/pull/2143)
+- fix: show when urgent issues are unknown on the status page by [@​arteeh-bot](https://github.com/arteeh-bot) in [projectbluefin/documentation#2141](https://github.com/projectbluefin/documentation/pull/2141)
+- ci(pages): run Harden Runner in the cache-prune job by [@​arteeh-bot](https://github.com/arteeh-bot) in [projectbluefin/documentation#2070](https://github.com/projectbluefin/documentation/pull/2070)
+- fix(factory): make the publishing failure figure cover the whole year by [@​arteeh-bot](https://github.com/arteeh-bot) in [projectbluefin/documentation#2125](https://github.com/projectbluefin/documentation/pull/2125)
+- fix(reports): credit every artist and label the pull request counts in the Year in Review by [@​arteeh-bot](https://github.com/arteeh-bot) in [projectbluefin/documentation#2107](https://github.com/projectbluefin/documentation/pull/2107)
+- fix: limit the length of names in the active systems counter by [@​arteeh-bot](https://github.com/arteeh-bot) in [projectbluefin/documentation#2090](https://github.com/projectbluefin/documentation/pull/2090)
+
+</details>
+
+---
+
+## Build Health
+
+### Raptor Race
+
+Keep Bluefin healthy with green builds. Wranglers apply within!
+
+| Image | Success Rate | Successes | Failures | Monthly Change |
+|------|--------------|-----------|----------|----------------|
+| `bluefin:stable` | 84.6% | 303 | 55 | ![+34.7%](https://img.shields.io/badge/%2B34.7%25-success?style=flat-square) |
+| `bluefin:latest` | 81.8% | 288 | 64 | ![+11.7%](https://img.shields.io/badge/%2B11.7%25-success?style=flat-square) |
+| `bluefin:lts` | 93.8% | 228 | 15 | ![+7.4%](https://img.shields.io/badge/%2B7.4%25-success?style=flat-square) |
+| `bluefin:lts-hwe` | 79.4% | 193 | 50 | ![-6.6%](https://img.shields.io/badge/--6.6%25-critical?style=flat-square) |
+| `bluefin-dx:lts` | 93% | 226 | 17 | ![+6%](https://img.shields.io/badge/%2B6%25-success?style=flat-square) |
+| `bluefin-gdx:lts` | 78.6% | 191 | 52 | ![-6.3%](https://img.shields.io/badge/--6.3%25-critical?style=flat-square) |
+
+### This Month's Highlights
+
+| Metric | Value |
+|--------|-------|
+| 📊 **Total Builds** | 1682 builds across all images |
+| 🏆 **Most Active** | `bluefin:stable` (358 builds) |
+| 💯 **100% Club** | _None. Vegeta is displeased._ |
+| ⏱️ **Avg Build Time** | 60 minutes across all variants |
+
+## Contributors
+
+### New Lights
+
+We welcome our newest Guardians to the project.
+
+> "I do not know what the future holds. But I know this: with you at our side, there is nothing we cannot face."
+> 
+> —Commander Zavala
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1.5rem', marginBottom: '2rem' }}>
+
+<GitHubProfileCard username="j1mc" highlight={true} />
+
+<GitHubProfileCard username="hivecommons-hive" highlight={true} />
+
+<GitHubProfileCard username="kylerankin" highlight={true} />
+
+<GitHubProfileCard username="Karibhou" highlight={true} />
+
+<GitHubProfileCard username="Xarianne" highlight={true} />
+
+<GitHubProfileCard username="SNThrailkill" highlight={true} />
+
+<GitHubProfileCard username="marczuverink" highlight={true} />
+
+<GitHubProfileCard username="dtg01100" highlight={true} />
+
+<GitHubProfileCard username="repires" highlight={true} />
+
+<GitHubProfileCard username="kreed" highlight={true} />
+
+<GitHubProfileCard username="murphym18" highlight={true} />
+
+<GitHubProfileCard username="bsherman" highlight="diamond" />
+
+<GitHubProfileCard username="pedrohqb" highlight={true} />
+
+<GitHubProfileCard username="tylerlange" highlight={true} />
+
+<GitHubProfileCard username="codexico" highlight={true} />
+
+<GitHubProfileCard username="King-of-Infinite-Space" highlight={true} />
+
+<GitHubProfileCard username="flaviomartil" highlight={true} />
+
+<GitHubProfileCard username="jedace07" highlight={true} />
+
+<GitHubProfileCard username="aboe76" highlight={true} />
+
+<GitHubProfileCard username="Worker030" highlight={true} />
+
+<GitHubProfileCard username="ahmedadan" highlight={true} sponsorUrl="https://github.com/sponsors/ahmedadan" />
+
+<GitHubProfileCard username="TB516" highlight={true} />
+
+<GitHubProfileCard username="d0s1s" highlight={true} />
+
+</div>
+
+### Wayfinders
+
+> "Define yourself by your actions."
+> 
+> —Lord Saladin
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1.5rem', marginBottom: '2rem' }}>
+
+<GitHubProfileCard username="mergeraptor" />
+
+<GitHubProfileCard username="hanthor" sponsorUrl="https://github.com/sponsors/hanthor" />
+
+<GitHubProfileCard username="castrojo" sponsorUrl="https://github.com/sponsors/castrojo" />
+
+<GitHubProfileCard username="Danathar" />
+
+<GitHubProfileCard username="juanresendiz813" />
+
+<GitHubProfileCard username="inffy" sponsorUrl="https://github.com/sponsors/inffy" />
+
+<GitHubProfileCard username="HuntedRaven7" />
+
+</div>
+
+---
+
+*Want to see the latest OS releases? Check out the [Changelogs](/changelogs). For announcements and deep dives, read our [Blog](/blog).*
+
+*This report was automatically generated from [todo.projectbluefin.io](https://todo.projectbluefin.io).*
+
+---
+
+*Generated on 2027-01-01*  
+[View Project Board](https://todo.projectbluefin.io) | [Report an Issue](https://github.com/projectbluefin/common/issues/new)
